@@ -29,7 +29,25 @@ Jaw clip-path polygon and mouth-box coordinates were hand-fit to this specific p
 photo): polygon `258,528 295,483 372,485 449,483 486,523 468,615 278,615`, mouth box `left:308 top:490 width:128`.
 
 ## tl.json / env.json status
-`tl.json` is currently the **placeholder** from `engine/timing.py` (word-count timing, total 66.25 s) — slightly over the 55–65 s
-target, fine to trim once real voice timing locks it in. `env.json` is currently a **silent placeholder** (all zeros, mouth
-closed) so test frames render; once `inbox/<id>.wav` arrives, run Workflow B (`sync_voice.py` → `transcribe.py` →
-`tools/avatar_env.py reels/Z_browser_google` to regenerate the real `env.json`) before the final render.
+Both are now **real**, built from the user's actual recorded voice (`voice.flac`, 64.23 s) via Workflow B: `tl.json` total
+63.23 s (`L` + `C`), `env.json` 1928 frames of real loudness. `voice.wav` itself is git-ignored (regenerable); `voice.flac` is
+committed, same convention as every other reel — `make_reel.py` auto-converts it back to `voice.wav` if missing.
+
+## Reproducing the final MP4 on a fresh clone
+Everything needed is committed **except the background track**, which is copyrighted (Eminem — "Without Me [Instrumental]")
+and deliberately kept out of this public repo. To rebuild on another PC:
+
+1. One-time setup (see root `CLAUDE.md`): `pip install -r requirements.txt`, `python -m playwright install chromium`,
+   `cd engine && npm install && cd ..`. Needs `ffmpeg` on PATH.
+2. **Manual step (only this one):** get your own copy of the track and place it at
+   `references/music/ref_track.mp3` (create the `references/music/` folder if it doesn't exist).
+3. Run, from the repo root:
+   ```
+   ffmpeg -y -i references/music/ref_track.mp3 -t 63.23 -af "afade=t=out:st=62.23:d=1" -ar 48000 -ac 2 reels/Z_browser_google/_music.wav
+   python engine/mixbed.py reels/Z_browser_google
+   python engine/mixvoice.py reels/Z_browser_google
+   python tools/make_reel.py reels/Z_browser_google Z_browser_google_YOUR_VOICE --skip-sound --fresh
+   ```
+   Output lands in `out/VOICED_Z_browser_google_YOUR_VOICE.mp4` (+ a no-voice `VL_..._NO_VOICE.mp4`).
+
+No other asset is missing — `voice.flac`, `tl.json`, `env.json`, `avatar.png`, `reel.js`, `scene.html`, `lines.txt` are all in git.

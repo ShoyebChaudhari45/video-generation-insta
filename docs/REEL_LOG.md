@@ -30,6 +30,7 @@ Core-tech reels: P, T, U, W, X (+ legacy EP20–EP39 interview/system-design epi
 | W_github | 49s | user voice ✅ | Resume पे GitHub link डाल दिया... पर recruiter ने click किया, तो उसे क्या दिखेगा |
 | X_finger | 53s | user voice ✅ | Phone ने तुम्हारी उंगली एक second से कम में पहचान ली... पर वो देखता क्या है? [pa |
 | Y_pharma | 69s | user voice ✅ + talking avatar | Medical store walo, dhyaan do! Ek naya rule aaya hai jisme har pharmacy ki websi |
+| Z_browser_google | 63s | user voice ✅ + talking avatar | Google.com type kiya... aur ek second se kam mein chhe cheezein ho gayi. Interview mein ye zaroor poochha jaata hai. |
 
 ## Posting plan suggested (Dec 2026)
 Mon: W (GitHub) → Tue/Wed: T (interview, after last-line fix) → Thu: U → weekend: P or C quiz. Business: Y (pharmacy), comment keyword PHARMACY.

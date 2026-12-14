@@ -1,0 +1,10 @@
+Google.com type kiya... aur ek second se kam mein chhe cheezein ho gayi. Interview mein ye zaroor poochha jaata hai. [pause 0.3]
+Step ek, DNS lookup: browser cache, phir OS, phir resolver — taaki google.com ka IP address mile.
+Step do, TCP connection: teen-way handshake — SYN, SYN-ACK, ACK — browser aur server connect ho jaate hain.
+Step teen, TLS handshake: encrypted connection banta hai — isi liye lock ka icon dikhta hai.
+Step chaar: browser, Google ke server ko ek HTTP GET request bhejta hai — "ye page bhej do".
+Step paanch: server HTML wapas bhejta hai, aur browser HTML, CSS, JavaScript — sab parse karta hai.
+Step chhe: rendering. Sab kuch pixels mein badalta hai, aur screen pe Google ka page aa jaata hai.
+Interview mein ye chhe steps order mein bolo — extra marks pakka milenge.
+Save kar lo, revise ke liye.
+Comment karo DNS — free PDF milegi, dus networking interview questions ki. Aur us dost ko bhejo jo interview de raha hai.

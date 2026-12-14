@@ -15,4 +15,7 @@ node_modules/
 __pycache__/
 *.mp4
 !references/**/*.mp4
+references/ref_reel.mp4
+docs/ref_frames/
 inbox/*.wav
+references/music/

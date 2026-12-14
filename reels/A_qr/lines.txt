@@ -1,0 +1,10 @@
+QR code का एक तिहाई हिस्सा फाड़ दो... फिर भी scan हो जाता है। कैसे? [pause 0.4]
+क्योंकि QR में data एक बार नहीं, extra backup के साथ लिखा होता है।
+इसे कहते हैं Reed-Solomon error correction। वही math, जो CDs और space probes में use होता है।
+QR के चार levels होते हैं: L, M, Q, और H।
+Level H में, लगभग तीस percent code खराब हो जाए, तब भी data वापस बन जाता है।
+इसीलिए लोग QR के बीच में logo चिपका देते हैं... और वो फिर भी चलता है।
+और ये तीन बड़े squares? ये camera को बताते हैं: code कहाँ है, और किस तरफ घूमा हुआ है।
+Tilt करो, उल्टा करो, आधा छुपा दो... phone फिर भी पकड़ लेता है।
+पर ध्यान रखो: scan होने का मतलब safe होना नहीं। अनजान QR से payment से पहले, नाम ज़रूर check करो।
+ऐसे ही tech secrets के लिए follow करो। और उस दोस्त को भेजो, जो हर QR scan कर लेता है।

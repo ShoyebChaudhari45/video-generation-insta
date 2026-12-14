@@ -1,0 +1,8 @@
+Quiz part तीन! तीन सवाल, तीन second। Score comment में।
+सवाल एक: phone पानी में गिरा। चावल में डालने से सूख जाएगा? [pause 3.0]
+नहीं! चावल से कोई खास फ़ायदा नहीं, उल्टा dust अंदर जा सकता है। Phone बंद करो, और खुली हवा में सूखने दो।
+सवाल दो: Bluetooth on रखने से battery जल्दी खत्म होती है? [pause 3.0]
+आज के phones में, ज़्यादा नहीं। Bluetooth low energy बहुत कम power लेता है।
+सवाल तीन: 5G phone है, तो हमेशा 5G मिलेगा? [pause 3.0]
+नहीं! Area में 5G network होना चाहिए, और plan भी support करे। वरना phone 4G पे ही चलेगा।
+कितने सही हुए? Comment करो zero से तीन। Part एक और दो profile पे हैं।

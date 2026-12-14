@@ -1,0 +1,25 @@
+@font-face{font-family:IDX;src:url(fonts/InterDisplay-ExtraBold.ttf)}
+@font-face{font-family:IDB;src:url(fonts/InterDisplay-Bold.ttf)}
+@font-face{font-family:ISB;src:url(fonts/Inter-SemiBold.ttf)}
+@font-face{font-family:JBM;src:url(fonts/JetBrainsMono-Medium.ttf)}
+@font-face{font-family:JBB;src:url(fonts/JetBrainsMono-Bold.ttf)}
+html,body{margin:0;background:#03050a;overflow:hidden}
+#stage{transform:scale(0.666667);transform-origin:0 0;position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--bg,radial-gradient(120% 70% at 50% 35%,#0d1630 0%,#060912 55%,#03050a 100%))}
+canvas#c{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#ui{position:absolute;inset:0;pointer-events:none}
+.abs{position:absolute}
+#vign{position:absolute;inset:0;background:radial-gradient(100% 75% at 50% 45%,transparent 55%,rgba(0,0,0,.6) 100%)}
+#flash{position:absolute;inset:0;background:#fff;opacity:0}
+#chrome{left:56px;right:56px;top:64px;display:flex;justify-content:space-between;font:500 26px JBM;color:#7d8799;letter-spacing:1px}
+#chrome b{color:var(--acc,#60a5fa);font-weight:500}
+.glass{background:linear-gradient(160deg,rgba(255,255,255,.13),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-radius:32px;box-shadow:0 30px 80px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.18)}
+.pill{display:inline-flex;align-items:center;gap:14px;padding:18px 30px;border-radius:999px;font:40px IDB;color:#06110c;white-space:nowrap}
+.mint{background:linear-gradient(135deg,#5ef2b0,#2fcf8a);box-shadow:0 14px 40px rgba(61,220,151,.45)}
+.coral{background:linear-gradient(135deg,#ff7a6e,#ff4b3e);color:#fff;box-shadow:0 14px 40px rgba(255,90,78,.5)}
+.amber{background:linear-gradient(135deg,#ffd27a,#ffb547);box-shadow:0 14px 40px rgba(255,181,71,.45)}
+.blue{background:linear-gradient(135deg,#60a5fa,#2563eb);color:#fff;box-shadow:0 14px 40px rgba(59,130,246,.5)}
+.violet{background:linear-gradient(135deg,#c084fc,#7c3aed);color:#fff;box-shadow:0 14px 40px rgba(124,58,237,.5)}
+.dark{background:rgba(10,14,22,.82);color:#ecf0f6;border:1px solid rgba(255,255,255,.14)}
+.label{font:28px JBM;color:#cfe;letter-spacing:2px}
+.card{border-radius:30px;padding:26px 30px}
+.safe{position:absolute;left:0;right:0;top:1250px;height:200px;pointer-events:none}

@@ -1,0 +1,10 @@
+Interview का पहला सवाल: tell me about yourself... और यहीं आधे लोग अपनी पूरी life story सुना देते हैं। [pause 0.3]
+Interviewer तुम्हारी biography नहीं, एक trailer सुनना चाहता है। एक minute के आस पास।
+Formula है: Present, Past, Future।
+Present: अभी क्या कर रहे हो। जैसे: मैं final year computer science student हूँ, और web development करता हूँ।
+Past: वो चीज़ जो इस role से match करे। जैसे: मैंने तीन projects बनाए, और एक internship की, जहाँ मेरा feature live गया।
+Future: तुम यहाँ क्यों हो। जैसे: अब मैं real users के लिए product बनाना चाहता हूँ, इसीलिए ये role।
+मत बोलो: family background, hobbies की लंबी list, या resume line by line पढ़ना।
+और रटना मत। तीन points याद रखो, बाकी natural बोलो।
+Bonus: end में एक hook छोड़ो, जैसे अपना best project, ताकि अगला सवाल वहीं से आए।
+Interview से पहले save करो। और उस दोस्त को भेजो, जिसका interview इस हफ़्ते है।

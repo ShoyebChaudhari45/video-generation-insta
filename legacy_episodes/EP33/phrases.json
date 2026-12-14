@@ -1,0 +1,137 @@
+{
+ "phrases": [
+  [
+   "Clinic mein phone baj raha hai...",
+   "reception busy hai...",
+   "aur patient doosre clinic chala gaya."
+  ],
+  [
+   "Aur ye sirf clinic ki kahani nahi hai."
+  ],
+  [
+   "Iska jawab:",
+   "WhatsApp bot.",
+   "Jo chaubees ghante, saaton din,",
+   "turant jawab deta hai."
+  ],
+  [
+   "Clinic ke liye:",
+   "appointment booking, doctor ki timings,",
+   "aur visit se pehle reminder."
+  ],
+  [
+   "Real estate ke liye:",
+   "budget aur location poocho,",
+   "matching properties bhejo,",
+   "aur site visit book karo."
+  ],
+  [
+   "Retail store ke liye:",
+   "catalog,",
+   "price, stock check,",
+   "aur order status,",
+   "sab chat mein."
+  ],
+  [
+   "Restaurant ke liye:",
+   "menu,",
+   "table booking, aur order.",
+   "Salon aur gym ke liye:",
+   "slot booking aur renewal reminders."
+  ],
+  [
+   "Coaching aur schools ke liye:",
+   "fees reminder,",
+   "class timings,",
+   "aur admission inquiry."
+  ],
+  [
+   "Aur jab sawal mushkil ho?",
+   "Bot chat ko tumhari team ke paas bhej deta hai.",
+   "Insaan aur bot,",
+   "saath mein."
+  ],
+  [
+   "Har lead, apne aap ek sheet ya CRM mein save.",
+   "Koi inquiry miss nahi."
+  ],
+  [
+   "Bas ek rule:",
+   "customer ki permission ke bina promotional message nahi.",
+   "Aur patients ka data,",
+   "safe rakho."
+  ],
+  [
+   "To:",
+   "turant reply, booking, reminders, leads...",
+   "bina extra staff."
+  ],
+  [
+   "Aur good news:",
+   "humare paas ye bots already ready hain:",
+   "clinic, real estate, retail, aur baaki businesses ke liye."
+  ],
+  [
+   "Apne business ke liye WhatsApp bot chahiye?",
+   "DM karo,",
+   "ya neeche comment karo BOT."
+  ],
+  [
+   "Main demo aur poori details bhej dunga.",
+   "Save kar lo."
+  ]
+ ],
+ "keys": [
+  "Clinic",
+  "clinic",
+  "phone",
+  "patient",
+  "WhatsApp",
+  "bot",
+  "Bot",
+  "chaubees",
+  "turant",
+  "appointment",
+  "reminder",
+  "Real",
+  "estate",
+  "budget",
+  "location",
+  "properties",
+  "visit",
+  "Retail",
+  "catalog",
+  "stock",
+  "order",
+  "Restaurant",
+  "menu",
+  "Salon",
+  "gym",
+  "slot",
+  "Coaching",
+  "fees",
+  "admission",
+  "team",
+  "Insaan",
+  "lead",
+  "sheet",
+  "CRM",
+  "miss",
+  "permission",
+  "data",
+  "safe",
+  "extra",
+  "staff",
+  "ready",
+  "DM",
+  "BOT",
+  "demo",
+  "Save"
+ ],
+ "gap_after_line": {
+  "0": 0.35,
+  "1": 0.6,
+  "2": 0.4,
+  "12": 0.65
+ }
+}

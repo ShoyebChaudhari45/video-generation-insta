@@ -1,0 +1,10 @@
+Glove पहन के phone चलाओ... कुछ नहीं होता। पर उंगली लगाते ही चल जाता है। क्यों? [pause 0.3]
+क्योंकि screen तुम्हारा touch महसूस नहीं करती। वो तुम्हारी body की बिजली महसूस करती है।
+Glass के नीचे, एक invisible grid होती है: पतली transparent तारों की, rows और columns में।
+ये grid एक छोटा सा electric field बनाती है।
+तुम्हारी उंगली conductive है। पास आते ही, वो उस जगह का charge थोड़ा खींच लेती है।
+Phone का chip, हर row और column को बहुत तेज़ी से scan करता है, और देखता है: कहाँ बदलाव हुआ।
+बदलाव का center निकालो... और मिल गया exact touch point। दो उंगलियाँ? दो points। इसीलिए zoom होता है।
+Glove कपड़ा है, insulator। Charge आगे जाता ही नहीं। इसीलिए touch gloves में conductive धागे होते हैं।
+और screen गीली हो, तो पानी भी charge खींचता है। Phone को लगता है तुम touch कर रहे हो: ghost touch।
+ऐसे ही रोज़ की tech के secrets के लिए follow करो। और उस दोस्त को भेजो, जो सर्दी में glove उतार के phone चलाता है।

@@ -1,0 +1,18 @@
+# generated - never commit
+**/frames/
+**/test_*.jpg
+**/ev_u/
+**/_music.wav
+**/_sfx.wav
+**/bed.wav
+**/mix_voice.wav
+**/voice.wav
+**/log*.txt
+out/
+models/
+engine/node_modules/
+node_modules/
+__pycache__/
+*.mp4
+!references/**/*.mp4
+inbox/*.wav

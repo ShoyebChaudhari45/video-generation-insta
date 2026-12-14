@@ -1,0 +1,112 @@
+{
+ "phrases": [
+  [
+   "Interviewer ne poocha:",
+   "ek reel pe tum bas teen second",
+   "zyada ruke...",
+   "aur poori feed badal gayi. Kaise?"
+  ],
+  [
+   "Kyunki",
+   "app tumhare likes se zyada,",
+   "tumhara rukna dekhta hai.",
+   "Bina bataye."
+  ],
+  [
+   "Ise kehte hain",
+   "implicit feedback."
+  ],
+  [
+   "Like karna, tum soch ke karte ho.",
+   "Par kitni der ruke, dobara dekha, share kiya... ye sab chupchaap note hota hai."
+  ],
+  [
+   "Har reel ki ek pehchaan hoti hai:",
+   "cricket,",
+   "comedy,",
+   "coding...",
+   "numbers ki ek list."
+  ],
+  [
+   "Aur tumhari bhi.",
+   "Tum jis reel pe ruke,",
+   "tumhari list thodi si uski taraf khisak gayi."
+  ],
+  [
+   "Ab agle scroll pe,",
+   "app laakhon reels mein se, sabse milti julti kuch sau chunta hai."
+  ],
+  [
+   "Phir unhe rank karta hai:",
+   "kis reel pe tum sabse zyada der rukoge?"
+  ],
+  [
+   "Par agar sirf wahi dikhaye jo tumhe pasand hai...",
+   "to tum ek hi cheez mein phas jaoge."
+  ],
+  [
+   "Isliye beech beech mein,",
+   "kuch random reels bhi.",
+   "Naya try karne ke liye.",
+   "Ise kehte hain explore."
+  ],
+  [
+   "Aur haan...",
+   "ye reel bhi, abhi note kar rahi hai,",
+   "ki tum ruke ho."
+  ],
+  [
+   "Signals,",
+   "pehchaan,",
+   "chuno,",
+   "rank karo,",
+   "aur thoda explore."
+  ],
+  [
+   "Ab socho:",
+   "agar app sirf watch time pe rank kare,",
+   "to kya galat ho sakta hai?"
+  ],
+  [
+   "Comment karo.",
+   "Aur save kar lo,",
+   "interview mein kaam aayega."
+  ]
+ ],
+ "keys": [
+  "Interviewer",
+  "reel",
+  "teen",
+  "second",
+  "feed",
+  "rukna",
+  "likes",
+  "implicit",
+  "feedback",
+  "note",
+  "chupchaap",
+  "pehchaan",
+  "cricket",
+  "comedy",
+  "coding",
+  "list",
+  "khisak",
+  "laakhon",
+  "sau",
+  "rank",
+  "phas",
+  "random",
+  "explore",
+  "Signals",
+  "watch",
+  "time",
+  "save",
+  "Comment"
+ ],
+ "gap_after_line": {
+  "0": 0.4,
+  "1": 0.6,
+  "9": 0.45,
+  "11": 0.65
+ }
+}

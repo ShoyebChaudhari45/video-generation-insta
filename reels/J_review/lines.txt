@@ -1,0 +1,10 @@
+खाना ज़बरदस्त... पर Google पे rating 3.8? नए customers वही देख के आगे बढ़ जाते हैं। [pause 0.3]
+Problem ये नहीं कि लोग खुश नहीं हैं। Problem ये है कि खुश customer अक्सर review लिखता ही नहीं।
+नाराज़ customer खुद ढूँढ के review लिखता है। खुश वाला बस चला जाता है।
+Fix: हर customer के लिए review देना आसान बना दो।
+एक: हर table पे QR stand। Scan करो, सीधा review page।
+दो: bill के साथ WhatsApp पे thank-you message, review link के साथ।
+तीन: हर review का reply करो। अच्छे का भी, बुरे का भी। नए customers ये देखते हैं।
+और ध्यान रखो: fake reviews, या review के बदले discount, बिल्कुल नहीं। Google की policy के खिलाफ़ है।
+ये पूरा system, QR, WhatsApp message और review alerts, हम set करते हैं।
+Comment करो REVIEW, setup की details भेजता हूँ। और किसी restaurant वाले दोस्त को भेजो।

@@ -1,0 +1,10 @@
+एक property का ad डाला... और पचास लोग message कर रहे हैं। पर कौन सच में खरीदेगा? [pause 0.3]
+हर एक को call करना? पूरा दिन चला जाता है। और serious buyer wait करते करते कहीं और चला जाता है।
+Fix: WhatsApp पे lead qualifier bot।
+Message आते ही bot तीन सवाल पूछता है: budget कितना, कौनसा area, और कब तक लेना है।
+हर जवाब के हिसाब से lead को tag मिलता है: hot, warm या cold।
+Hot lead? तुरंत आपको alert, और bot site visit का slot book कर देता है।
+Warm और cold leads को brochure, photos और price list automatic।
+और सब एक sheet में: नाम, budget, area, status। कुछ भी भूलना नहीं।
+Builders, brokers, rental agents... सबके लिए काम करता है।
+अपने लिए bot चाहिए? Comment करो PROPERTY, या DM करो। और किसी property वाले दोस्त को भेजो।

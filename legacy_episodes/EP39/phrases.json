@@ -1,0 +1,111 @@
+{
+ "gap_in": 0.1,
+ "gap_line": 0.18,
+ "gap_after_line": {
+  "1": 0.5,
+  "10": 0.5
+ },
+ "keys": [
+  "Einstein",
+  "GALAT",
+  "Maps",
+  "10",
+  "1977",
+  "yakeen",
+  "sunta",
+  "20,000",
+  "time",
+  "4",
+  "1",
+  "microsecond",
+  "300",
+  "atomic",
+  "slow",
+  "fast",
+  "38",
+  "band",
+  "Bees",
+  "Einstein",
+  "ON",
+  "100",
+  "limit",
+  "GPS",
+  "physics"
+ ],
+ "phrases": [
+  [
+   "Agar Einstein galat hota...",
+   "to tumhara Google Maps, har din 10 kilometer aur galat hota jaata."
+  ],
+  [
+   "Aur ye baat, 1977 mein space mein test hui thi.",
+   "Kuch logon ko yakeen hi nahi tha...",
+   "wo kahani end mein."
+  ],
+  [
+   "Pehle ek galatfehmi todte hain:",
+   "tumhara phone, satellite se baat karta hi nahi.",
+   "Wo sirf sunta hai."
+  ],
+  [
+   "Upar,",
+   "20,000 kilometer pe, GPS satellites lagaataar bolte hain:",
+   "main kahan hoon,",
+   "aur abhi exact time kya hai."
+  ],
+  [
+   "Signal ko pahunchne mein kitna time laga,",
+   "usse phone doori naapta hai.",
+   "4 satellites ki doori,",
+   "aur tumhari exact location."
+  ],
+  [
+   "Par light itni tez hai,",
+   "ki time mein sirf 1 microsecond ki galti...",
+   "aur tum 300 meter galat."
+  ],
+  [
+   "Isliye har satellite mein atomic clock hai.",
+   "Par yahin Einstein ki entry hoti hai."
+  ],
+  [
+   "Satellite bahut tez daud raha hai, to uski ghadi slow chalti hai.",
+   "Par upar gravity kam hai,",
+   "to ghadi fast chalti hai."
+  ],
+  [
+   "Dono ka hisaab:",
+   "satellite ki ghadi, roz lagbhag 38 microsecond aage.",
+   "Matlab,",
+   "roz 10 kilometer ki galti."
+  ],
+  [
+   "Ab wo kahani:",
+   "1977 mein, ek test satellite, atomic clock ke saath space mein gayi.",
+   "Kuch logon ko shak tha, ki Einstein wala effect sach mein hota bhi hai."
+  ],
+  [
+   "Isliye correction ka switch band rakha gaya.",
+   "Bees din tak, ghadi ko bas dekha gaya."
+  ],
+  [
+   "Aur ghadi, lagbhag theek utni hi aage bhaagi, jitna Einstein ne kaha tha.",
+   "Switch ON hua."
+  ],
+  [
+   "Aaj har GPS satellite ki ghadi, launch se pehle hi, Einstein ke hisaab se set hoti hai."
+  ],
+  [
+   "100 saal purani ek equation,",
+   "aaj ambulance ko, delivery boy ko,",
+   "aur tumhein,",
+   "sahi gali tak pahuncha rahi hai.",
+   "Human mind ki koi limit nahi."
+  ],
+  [
+   "Comment karo GPS.",
+   "Aur ye reel us dost ko bhejo, jo kehta tha:",
+   "physics padhke kya hoga."
+  ]
+ ]
+}

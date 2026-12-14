@@ -1,0 +1,10 @@
+Resume पे GitHub link डाल दिया... पर recruiter ने click किया, तो उसे क्या दिखेगा? [pause 0.3]
+खाली profile, या tutorial के copy projects? वहीं पे बात खत्म।
+चार चीज़ें ठीक करो।
+एक: profile README। एक line में तुम कौन हो, क्या बनाते हो, और कैसे contact करें।
+दो: अपने best तीन या चार projects pin करो। बाकी सब पीछे।
+तीन: हर project का README: क्या problem solve करता है, screenshot, और live link।
+Live link सबसे ज़रूरी। Code से पहले, चलता हुआ project दिखना चाहिए।
+चार: commit messages साफ़ लिखो। final final दो नहीं, login page पे validation add किया।
+और tutorial copy करने की जगह, एक छोटा real problem solve करो। वही interview में बात करने लायक होता है।
+Save करो, और उस दोस्त को भेजो, जिसका GitHub अभी खाली है।

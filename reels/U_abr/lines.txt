@@ -1,0 +1,10 @@
+Video शुरू होते ही धुंधली... और दो second बाद अचानक HD। ये glitch नहीं, smart trick है। [pause 0.3]
+Server पे एक ही video कई quality में रखी होती है: 240p, 480p, 720p, 1080p।
+और हर video छोटे-छोटे टुकड़ों में कटी होती है, कुछ second के chunks।
+App हर chunk से पहले तुम्हारी internet speed नापता है।
+Speed कम? अगला chunk low quality का। Speed अच्छी? अगला HD।
+शुरू में speed पता नहीं होती, इसीलिए पहले low quality, ताकि video तुरंत चले।
+इसे कहते हैं adaptive bitrate streaming। Buffering कम, video चलती रहती है।
+Metro में quality गिरती है, Wi-Fi पे वापस HD: यही system काम कर रहा है।
+और data बचाना है? Settings में quality खुद low पे fix कर दो।
+ऐसे ही tech secrets के लिए follow करो। और उस दोस्त को भेजो, जो हर बार quality 1080 पे लगाता है।

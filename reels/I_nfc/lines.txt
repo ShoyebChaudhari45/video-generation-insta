@@ -1,0 +1,10 @@
+तुम्हारे card में battery नहीं है... फिर भी tap करते ही payment हो जाता है। Power कहाँ से आता है? [pause 0.3]
+Card के अंदर एक छोटा chip है, और पूरे card में घूमता हुआ एक पतला तार: antenna coil।
+Machine एक invisible magnetic field बनाती है।
+Card पास आया, field coil से गुज़री... और coil में current बन गया। वही chip को on कर देता है।
+इसे कहते हैं induction। Wireless charging भी इसी principle पे चलती है।
+Chip on होते ही, वो field को हल्का सा बदल के data वापस भेजता है।
+Range सिर्फ़ कुछ centimetre। इसीलिए card को machine के बिल्कुल पास लाना पड़ता है।
+और हर payment पे chip एक नया one-time code बनाता है। Copy करके दोबारा use करना बहुत मुश्किल।
+Phone से tap करते हो? वहाँ phone का NFC chip यही काम करता है।
+ऐसे ही tech secrets के लिए follow करो। और उस दोस्त को भेजो, जो सोचता था card में battery है।

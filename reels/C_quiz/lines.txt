@@ -1,0 +1,8 @@
+तीन tech सवाल। हर एक के लिए तीन second। अपना score comment में लिखना।
+सवाल एक: phone airplane mode पे है। GPS काम करेगा? [pause 3.0]
+हाँ! GPS सिर्फ़ satellites को सुनता है। Internet बस map दिखाने के लिए चाहिए।
+सवाल दो: incognito mode में, तुम्हारी browsing office या Wi-Fi वाले को दिख सकती है? [pause 3.0]
+हाँ, दिख सकती है। Incognito बस तुम्हारे phone पे history save नहीं करता। Network से नहीं छुपाता।
+सवाल तीन: phone को रात भर charging पे छोड़ना, battery खराब करता है? [pause 3.0]
+आज के phones में, ज़्यादा नहीं। Charging सौ पे अपने आप रुक जाती है, और optimized charging अस्सी पे hold करती है। बस phone गरम ना हो।
+कितने सही हुए? Comment करो: zero, एक, दो, या तीन। और ये quiz उस दोस्त को भेजो, जो खुद को tech expert समझता है।

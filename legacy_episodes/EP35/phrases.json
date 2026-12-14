@@ -1,0 +1,124 @@
+{
+ "phrases": [
+  [
+   "GTA 6 ke ek clip ko,",
+   "paanch lakh se zyada views...",
+   "launch ke pehle hi hafte mein."
+  ],
+  [
+   "Aur aise clips se, log paise kama rahe hain.",
+   "Ise kehte hain clipping."
+  ],
+  [
+   "Par zyadatar naye clippers,",
+   "ek galti karte hain...",
+   "jisse unka video hi hat jaata hai.",
+   "Wo galti,",
+   "end mein."
+  ],
+  [
+   "Pehle paisa:",
+   "brands aur creators, har hazaar views ka pay karte hain."
+  ],
+  [
+   "Zyadatar campaigns mein, lagbhag ek dollar per hazaar views."
+  ],
+  [
+   "Matlab ek lakh views,",
+   "lagbhag sau dollar.",
+   "Aur har clip ki ek limit."
+  ],
+  [
+   "To asli game hai: viral clip."
+  ],
+  [
+   "Viral GTA clip ka formula:",
+   "pehle do second mein situation samajh aaye."
+  ],
+  [
+   "Phir reaction.",
+   "Phir payoff...",
+   "aur payoff ke turant baad,",
+   "clip khatam."
+  ],
+  [
+   "Pandrah se tees second.",
+   "Bade captions.",
+   "Roz post."
+  ],
+  [
+   "Ab wo galti:",
+   "Rockstar leaks, spoilers, ending,",
+   "aur sirf cutscenes wale clips hata deta hai.",
+   "Cheats aur mod menus bhi."
+  ],
+  [
+   "Aur unki policy gameplay footage ko non-commercial use ke liye allow karti hai.",
+   "Isliye sirf game footage se paisa?",
+   "Takedown ka risk hamesha."
+  ],
+  [
+   "Smart tareeka:",
+   "apna face, apni commentary,",
+   "apna funny angle.",
+   "Original content zyada safe hai,",
+   "aur aksar uska rate bhi zyada."
+  ],
+  [
+   "Clipping ki poori checklist chahiye?",
+   "Comment karo CLIP.",
+   "Aur ye reel us dost ko bhejo, jo din bhar GTA 6 khel raha hai."
+  ]
+ ],
+ "keys": [
+  "GTA",
+  "6",
+  "paanch",
+  "lakh",
+  "views",
+  "paise",
+  "clipping",
+  "galti",
+  "hat",
+  "end",
+  "paisa",
+  "hazaar",
+  "dollar",
+  "sau",
+  "limit",
+  "viral",
+  "formula",
+  "situation",
+  "reaction",
+  "payoff",
+  "khatam",
+  "Pandrah",
+  "tees",
+  "captions",
+  "Roz",
+  "Rockstar",
+  "leaks",
+  "spoilers",
+  "ending",
+  "cutscenes",
+  "Cheats",
+  "mod",
+  "non-commercial",
+  "Takedown",
+  "risk",
+  "face",
+  "commentary",
+  "funny",
+  "Original",
+  "safe",
+  "rate",
+  "CLIP",
+  "dost",
+  "bhejo"
+ ],
+ "gap_in": 0.12,
+ "gap_line": 0.22,
+ "gap_after_line": {
+  "2": 0.5
+ }
+}

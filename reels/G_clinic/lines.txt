@@ -1,0 +1,10 @@
+Doctor साहब, appointment book हुई... और patient आया ही नहीं? Slot खाली, time बर्बाद। [pause 0.3]
+अक्सर patient भूल जाता है। या plan बदल गया, पर बताया नहीं।
+Solution simple है: automatic WhatsApp reminders।
+Booking होते ही: confirmation message, date, time और location के साथ।
+एक दिन पहले: reminder, एक button के साथ: आ रहे हैं, या reschedule।
+दो घंटे पहले: एक और छोटा reminder।
+किसी ने cancel किया? Waiting list वाले patient को तुरंत खाली slot का message।
+और visit के बाद: follow-up और review का link। सब automatic, staff को कुछ नहीं करना।
+Clinic, salon, coaching, gym... जहाँ भी appointment है, ये काम करता है।
+अपने clinic के लिए चाहिए? Comment करो CLINIC, या सीधा DM करो। और किसी doctor दोस्त को भेजो।

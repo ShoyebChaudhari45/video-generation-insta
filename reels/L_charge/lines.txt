@@ -1,0 +1,10 @@
+एक charger से phone आधे घंटे में आधा भर जाता है... दूसरे से घंटों लग जाते हैं। फ़र्क क्या है? [pause 0.3]
+Power का formula simple है: volt गुणा ampere।
+Normal charger: पाँच volt, दो ampere। दस watt।
+Fast charger voltage बढ़ा देता है: नौ, बारह, या बीस volt तक। Watt कई गुना।
+पर charger ज़बरदस्ती नहीं करता। पहले phone और charger बात करते हैं: तुम कितना ले सकते हो?
+इस बात-चीत को कहते हैं Power Delivery protocol। Phone जितना बोले, charger उतना ही देता है।
+इसीलिए zero से पचास percent बहुत fast होता है... और अस्सी के बाद charging slow हो जाती है, battery को बचाने के लिए।
+और सबसे बड़ा दुश्मन: गर्मी। Phone गरम हुआ, तो speed खुद कम हो जाती है।
+गलत या सस्ता charger लगाया? Phone safe रहने के लिए slow charging पे चला जाता है।
+ऐसे ही tech secrets के लिए follow करो। और उस दोस्त को भेजो, जिसका phone पूरा दिन charging पे रहता है।

@@ -1,0 +1,15 @@
+अगर Einstein गलत होता... तो तुम्हारा Google Maps, हर दिन दस किलोमीटर और गलत होता जाता।
+और ये बात, 1977 में space में test हुई थी। कुछ लोगों को यकीन ही नहीं था... वो कहानी end में।
+पहले एक गलतफ़हमी तोड़ते हैं: तुम्हारा phone, satellite से बात करता ही नहीं। वो सिर्फ़ सुनता है।
+ऊपर, बीस हज़ार किलोमीटर पे, GPS satellites लगातार बोलते हैं: मैं कहाँ हूँ, और अभी exact time क्या है।
+Signal को पहुँचने में कितना time लगा, उससे phone दूरी नापता है। चार satellites की दूरी, और तुम्हारी exact location।
+पर light इतनी तेज़ है, कि time में सिर्फ़ एक microsecond की गलती... और तुम तीन सौ meter गलत।
+इसलिए हर satellite में atomic clock है। पर यहीं Einstein की entry होती है।
+Satellite बहुत तेज़ दौड़ रहा है, तो उसकी घड़ी slow चलती है। पर ऊपर gravity कम है, तो घड़ी fast चलती है।
+दोनों का हिसाब: satellite की घड़ी, रोज़ लगभग अड़तीस microsecond आगे। मतलब, रोज़ दस किलोमीटर की गलती।
+अब वो कहानी: 1977 में, एक test satellite, atomic clock के साथ space में गई। कुछ लोगों को शक था, कि Einstein वाला effect सच में होता भी है।
+इसलिए correction का switch बंद रखा गया। बीस दिन तक, घड़ी को बस देखा गया।
+और घड़ी, लगभग ठीक उतनी ही आगे भागी, जितना Einstein ने कहा था। Switch on हुआ।
+आज हर GPS satellite की घड़ी, launch से पहले ही, Einstein के हिसाब से set होती है।
+सौ साल पुरानी एक equation, आज ambulance को, delivery boy को, और तुम्हें, सही गली तक पहुँचा रही है। Human mind की कोई limit नहीं।
+Comment करो GPS। और ये reel उस दोस्त को भेजो, जो कहता था: physics पढ़के क्या होगा।

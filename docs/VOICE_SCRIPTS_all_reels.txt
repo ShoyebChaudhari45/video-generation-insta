@@ -1,0 +1,946 @@
+TECHWITH_SHOY · 4 VOICELESS REELS · VOICE SCRIPTS
+
+HOW TO RECORD (all 4):
+1. ElevenLabs → Bunty (same settings as always). Paste the whole script in one go (Devanagari, exactly as written).
+2. Speed: export and set it to 1.15× (what we used for EP39). Your voice should end at about the 'voice ends' time below.
+3. In CapCut/Edits: put the MP4 on the timeline, drop the voice on top starting at 0.25 s. If it ends slightly early/late, use Speed on the voice clip to match the 'voice ends' time.
+4. Each line has a [start → end] time. Visuals change on those times, so the voice lines up. Text on screen is line-level (not word-by-word), so small drift is fine.
+5. Turn ON auto-captions in Edits/CapCut. The bottom area (just under the middle of the screen) is kept free for them.
+6. The MP4 already has music + sound effects, mixed low (-20 LUFS) so your voice sits on top. Keep voice at 100%, music clip at 100%.
+7. The pause marked (quiet) is a countdown/beat, don't fill it.
+
+======================================================================
+REEL A · QR code phat gaya fir bhi scan? (Wonder explainer)
+File: VL_A_QR_code_phat_gaya_NO_VOICE.mp4
+======================================================================
+
+▶ PASTE INTO ELEVENLABS:
+
+QR code का एक तिहाई हिस्सा फाड़ दो... फिर भी scan हो जाता है। कैसे? 
+क्योंकि QR में data एक बार नहीं, extra backup के साथ लिखा होता है।
+इसे कहते हैं Reed-Solomon error correction। वही math, जो CDs और space probes में use होता है।
+QR के चार levels होते हैं: L, M, Q, और H।
+Level H में, लगभग तीस percent code खराब हो जाए, तब भी data वापस बन जाता है।
+इसीलिए लोग QR के बीच में logo चिपका देते हैं... और वो फिर भी चलता है।
+और ये तीन बड़े squares? ये camera को बताते हैं: code कहाँ है, और किस तरफ घूमा हुआ है।
+Tilt करो, उल्टा करो, आधा छुपा दो... phone फिर भी पकड़ लेता है।
+पर ध्यान रखो: scan होने का मतलब safe होना नहीं। अनजान QR से payment से पहले, नाम ज़रूर check करो।
+ऐसे ही tech secrets के लिए follow करो। और उस दोस्त को भेजो, जो हर QR scan कर लेता है।
+
+▶ TIMING (start → end of each line):
+Total video: 65.3 s · voice ends ~62.5 s
+
+[0:00.25 → 0:05.80]  QR code का एक तिहाई हिस्सा फाड़ दो... फिर भी scan हो जाता है। कैसे?
+[0:06.42 → 0:11.61]  क्योंकि QR में data एक बार नहीं, extra backup के साथ लिखा होता है।
+[0:11.83 → 0:18.10]  इसे कहते हैं Reed-Solomon error correction। वही math, जो CDs और space probes में use होता है।
+[0:18.32 → 0:22.43]  QR के चार levels होते हैं: L, M, Q, और H।
+[0:22.65 → 0:28.92]  Level H में, लगभग तीस percent code खराब हो जाए, तब भी data वापस बन जाता है।
+[0:29.14 → 0:35.05]  इसीलिए लोग QR के बीच में logo चिपका देते हैं... और वो फिर भी चलता है।
+[0:35.27 → 0:42.26]  और ये तीन बड़े squares? ये camera को बताते हैं: code कहाँ है, और किस तरफ घूमा हुआ है।
+[0:42.48 → 0:47.31]  Tilt करो, उल्टा करो, आधा छुपा दो... phone फिर भी पकड़ लेता है।
+[0:47.53 → 0:54.88]  पर ध्यान रखो: scan होने का मतलब safe होना नहीं। अनजान QR से payment से पहले, नाम ज़रूर check करो।
+[0:55.10 → 1:02.45]  ऐसे ही tech secrets के लिए follow करो। और उस दोस्त को भेजो, जो हर QR scan कर लेता है।
+
+▶ CAPTION:
+😱 QR code ka 1/3 hissa phaad do… phir bhi scan ho jaata hai! Kaise? 🤯
+Error correction ka magic, aur ek safety tip jo har UPI user ko pata honi chahiye ⚠️
+👉 End wala QR asli hai, scan karke dekho 😉
+📤 Us dost ko bhejo jo har QR scan kar leta hai
+#qrcode #techfacts #upi #cybersafety #howitworks #techexplained #techindia #techwithshoy
+
+======================================================================
+REEL B · 5 galtiyan jo customers bhaga rahi hain (Business owners)
+File: VL_B_5_galtiyan_dukaan_NO_VOICE.mp4
+======================================================================
+
+▶ PASTE INTO ELEVENLABS:
+
+आपकी दुकान अच्छी है... फिर भी customers पड़ोस वाले के पास जा रहे हैं? ये पाँच गलतियाँ check करो।
+गलती नंबर एक: Google पे आपकी दुकान है ही नहीं। लोग near me search करते हैं, और आपका नाम आता ही नहीं।
+नंबर दो: WhatsApp पे reply घंटों बाद। तब तक customer किसी और से ले चुका होता है।
+नंबर तीन: website नहीं, या इतनी slow कि खुलने से पहले ही लोग back दबा देते हैं।
+नंबर चार: हर दिन वही काम हाथ से। Bill, reminder, follow-up... जो machine कर सकती है।
+और नंबर पाँच, सबसे बड़ी: पुराने customers को कभी दोबारा याद ही नहीं दिलाया। 
+अच्छी बात? ये पाँचों fix हो सकते हैं, और ज़्यादा महंगे भी नहीं।
+Google profile, WhatsApp auto-reply, fast website, automation... सब हम set करते हैं।
+Comment करो FIX, मैं free checklist भेजता हूँ। या सीधा DM करो। और ये reel किसी दुकान वाले दोस्त को भेजो।
+
+▶ TIMING (start → end of each line):
+Total video: 60.9 s · voice ends ~58.1 s
+
+[0:00.25 → 0:07.24]  आपकी दुकान अच्छी है... फिर भी customers पड़ोस वाले के पास जा रहे हैं? ये पाँच गलतियाँ check करो।
+[0:07.46 → 0:15.53]  गलती नंबर एक: Google पे आपकी दुकान है ही नहीं। लोग near me search करते हैं, और आपका नाम आता ही नहीं।
+[0:15.75 → 0:22.02]  नंबर दो: WhatsApp पे reply घंटों बाद। तब तक customer किसी और से ले चुका होता है।
+[0:22.24 → 0:28.51]  नंबर तीन: website नहीं, या इतनी slow कि खुलने से पहले ही लोग back दबा देते हैं।
+[0:28.73 → 0:34.64]  नंबर चार: हर दिन वही काम हाथ से। Bill, reminder, follow-up... जो machine कर सकती है।
+[0:34.86 → 0:40.05]  और नंबर पाँच, सबसे बड़ी: पुराने customers को कभी दोबारा याद ही नहीं दिलाया।
+[0:40.67 → 0:45.50]  अच्छी बात? ये पाँचों fix हो सकते हैं, और ज़्यादा महंगे भी नहीं।
+[0:45.72 → 0:50.19]  Google profile, WhatsApp auto-reply, fast website, automation... सब हम set करते हैं।
+[0:50.41 → 0:58.12]  Comment करो FIX, मैं free checklist भेजता हूँ। या सीधा DM करो। और ये reel किसी दुकान वाले दोस्त को भेजो।
+
+▶ CAPTION:
+Dukaan achhi hai, phir bhi customers padosi ke paas? 😤 Ye 5 galtiyan check karo 👇
+💬 Comment "FIX", free checklist DM mein
+📩 Ya seedha DM: Google profile, WhatsApp auto-reply, website, automation sab set karte hain
+📤 Kisi dukaan wale dost ko bhejo
+#smallbusiness #businessgrowth #localbusiness #whatsappbusiness #googlebusinessprofile #dukaan #techwithshoy
+
+======================================================================
+REEL C · 3 tech sawal, 3 second (Quiz / comments)
+⚠️ QUIZ NOTE: ElevenLabs won't leave the 3-second countdown gaps. After generating, cut the audio right after each question (after 'GPS kaam karega?', 'dikh sakti hai?', 'kharab karta hai?') and slide the next part so it starts at the time listed below. The countdown beeps in the MP4 fill the gap.
+File: VL_C_tech_quiz_3_sawal_NO_VOICE.mp4
+======================================================================
+
+▶ PASTE INTO ELEVENLABS:
+
+तीन tech सवाल। हर एक के लिए तीन second। अपना score comment में लिखना।
+सवाल एक: phone airplane mode पे है। GPS काम करेगा? 
+हाँ! GPS सिर्फ़ satellites को सुनता है। Internet बस map दिखाने के लिए चाहिए।
+सवाल दो: incognito mode में, तुम्हारी browsing office या Wi-Fi वाले को दिख सकती है? 
+हाँ, दिख सकती है। Incognito बस तुम्हारे phone पे history save नहीं करता। Network से नहीं छुपाता।
+सवाल तीन: phone को रात भर charging पे छोड़ना, battery खराब करता है? 
+आज के phones में, ज़्यादा नहीं। Charging सौ पे अपने आप रुक जाती है, और optimized charging अस्सी पे hold करती है। बस phone गरम ना हो।
+कितने सही हुए? Comment करो: zero, एक, दो, या तीन। और ये quiz उस दोस्त को भेजो, जो खुद को tech expert समझता है।
+
+▶ TIMING (start → end of each line):
+Total video: 63.0 s · voice ends ~60.2 s
+
+[0:00.25 → 0:05.44]  तीन tech सवाल। हर एक के लिए तीन second। अपना score comment में लिखना।
+[0:05.66 → 0:09.41]  सवाल एक: phone airplane mode पे है। GPS काम करेगा?
+[0:12.63 → 0:17.82]  हाँ! GPS सिर्फ़ satellites को सुनता है। Internet बस map दिखाने के लिए चाहिए।
+[0:18.04 → 0:23.59]  सवाल दो: incognito mode में, तुम्हारी browsing office या Wi-Fi वाले को दिख सकती है?
+[0:26.81 → 0:33.08]  हाँ, दिख सकती है। Incognito बस तुम्हारे phone पे history save नहीं करता। Network से नहीं छुपाता।
+[0:33.30 → 0:38.13]  सवाल तीन: phone को रात भर charging पे छोड़ना, battery खराब करता है?
+[0:41.35 → 0:51.22]  आज के phones में, ज़्यादा नहीं। Charging सौ पे अपने आप रुक जाती है, और optimized charging अस्सी पे hold करती है। बस phone गरम ना हो।
+[0:51.44 → 1:00.23]  कितने सही हुए? Comment करो: zero, एक, दो, या तीन। और ये quiz उस दोस्त को भेजो, जो खुद को tech expert समझता है।
+
+▶ CAPTION:
+🧠 3 tech sawal, har ek ke liye 3 second. Kitne sahi hue?
+Comment mein score likho: 0, 1, 2 ya 3 👇
+📤 Us dost ko bhejo jo khud ko tech expert samajhta hai 😏
+#techquiz #quiz #techfacts #gps #incognito #battery #techindia #techwithshoy
+
+======================================================================
+REEL D · 5 skills = pehla client (Earn with tech + Partner)
+File: VL_D_5_skills_pehla_client_NO_VOICE.mp4
+======================================================================
+
+▶ PASTE INTO ELEVENLABS:
+
+College में हो, और pocket money से आगे कमाना है? ये पाँच skills सीखो, जिनके clients आज ढूँढ रहे हैं।
+एक: Reels editing। हर business को हर हफ़्ते content चाहिए।
+दो: Website बनाना। No-code tools से भी, छोटी दुकानों की पहली website।
+तीन: WhatsApp और email automation। एक बार set करो, business का रोज़ का time बचाओ।
+चार: Google Business Profile setup। Local दुकानों को map पे लाना। Simple, पर बहुत काम का।
+पाँच: AI से apps और tools बनाना। Prompt से prototype, फिर client के लिए polish।
+पहला client कहाँ? अपने मोहल्ले की दुकान। एक काम free करो, result दिखाओ, फिर charge करो।
+और अगर तुम already ये कर सकते हो, तो हमारे partner program में आओ। Business owners हम लाते हैं, काम साथ मिलके।
+Comment करो SKILL, मैं हर skill का free roadmap भेजता हूँ। और उस दोस्त को भेजो, जो पूछता है: पैसे कैसे कमाऊँ?
+
+▶ TIMING (start → end of each line):
+Total video: 59.5 s · voice ends ~56.6 s
+
+[0:00.25 → 0:07.60]  College में हो, और pocket money से आगे कमाना है? ये पाँच skills सीखो, जिनके clients आज ढूँढ रहे हैं।
+[0:07.82 → 0:11.57]  एक: Reels editing। हर business को हर हफ़्ते content चाहिए।
+[0:11.79 → 0:16.26]  दो: Website बनाना। No-code tools से भी, छोटी दुकानों की पहली website।
+[0:16.48 → 0:22.03]  तीन: WhatsApp और email automation। एक बार set करो, business का रोज़ का time बचाओ।
+[0:22.25 → 0:28.16]  चार: Google Business Profile setup। Local दुकानों को map पे लाना। Simple, पर बहुत काम का।
+[0:28.38 → 0:33.93]  पाँच: AI से apps और tools बनाना। Prompt से prototype, फिर client के लिए polish।
+[0:34.15 → 0:40.06]  पहला client कहाँ? अपने मोहल्ले की दुकान। एक काम free करो, result दिखाओ, फिर charge करो।
+[0:40.28 → 0:48.35]  और अगर तुम already ये कर सकते हो, तो हमारे partner program में आओ। Business owners हम लाते हैं, काम साथ मिलके।
+[0:48.57 → 0:56.64]  Comment करो SKILL, मैं हर skill का free roadmap भेजता हूँ। और उस दोस्त को भेजो, जो पूछता है: पैसे कैसे कमाऊँ?
+
+▶ CAPTION:
+🎓 College mein ho aur pocket money se aage kamana hai? Ye 5 skills seekho 💸
+Pehla client kahan milega? Reel end tak dekho 👀
+💬 Comment "SKILL", har skill ka free roadmap DM mein
+🤝 Already kar sakte ho? Partner program ke liye DM karo
+#freelancing #collegestudents #sidehustle #skills #earnmoney #aitools #techwithshoy
+
+######################################################################
+BATCH 2 (E–H) · timings are from the AI voice. If you re-voice with Bunty,
+set ElevenLabs speed so each line lands near its start time (or just use the VOICED file).
+######################################################################
+
+======================================================================
+REEL E · Quiz part 2
+Files: VL_E_tech_quiz_part2_NO_VOICE.mp4 / VOICED_E_tech_quiz_part2.mp4
+======================================================================
+
+▶ PASTE INTO ELEVENLABS:
+
+Quiz part दो! तीन नए सवाल, हर एक के लिए तीन second। Score comment में।
+सवाल एक: phone से photo delete की... तो वो तुरंत हमेशा के लिए गायब?
+नहीं! ज़्यादातर phones में वो पहले trash या recently deleted में जाती है, और तीस दिन या उससे ज़्यादा वहीं रहती है।
+सवाल दो: public Wi-Fi पे, https वाली site पे password डालना safe है?
+ज़्यादातर हाँ। Https data को encrypt करता है। बस नकली Wi-Fi और नकली login page से बचो, address bar ज़रूर check करो।
+सवाल तीन: battery को zero percent तक खत्म करके charge करना, battery के लिए अच्छा है?
+नहीं! आज की lithium batteries को पूरा खाली करने की ज़रूरत नहीं। बार बार zero तक जाना उल्टा नुकसान करता है।
+कितने सही हुए? Comment करो zero, एक, दो या तीन। और part एक नहीं देखा, तो profile पे जाओ।
+
+▶ TIMING:
+Total video: 59.6 s · voice ends ~56.8 s
+
+[0:00.25 → 0:05.19]  Quiz part दो! तीन नए सवाल, हर एक के लिए तीन second। Score comment में।
+[0:05.39 → 0:08.98]  सवाल एक: phone से photo delete की... तो वो तुरंत हमेशा के लिए गायब?
+[0:12.18 → 0:18.63]  नहीं! ज़्यादातर phones में वो पहले trash या recently deleted में जाती है, और तीस दिन या उससे ज़्यादा वहीं रहती है।
+[0:18.83 → 0:23.38]  सवाल दो: public Wi-Fi पे, https वाली site पे password डालना safe है?
+[0:26.58 → 0:35.33]  ज़्यादातर हाँ। Https data को encrypt करता है। बस नकली Wi-Fi और नकली login page से बचो, address bar ज़रूर check करो।
+[0:35.53 → 0:40.30]  सवाल तीन: battery को zero percent तक खत्म करके charge करना, battery के लिए अच्छा है?
+[0:43.50 → 0:50.31]  नहीं! आज की lithium batteries को पूरा खाली करने की ज़रूरत नहीं। बार बार zero तक जाना उल्टा नुकसान करता है।
+[0:50.51 → 0:56.83]  कितने सही हुए? Comment करो zero, एक, दो या तीन। और part एक नहीं देखा, तो profile पे जाओ।
+
+▶ CAPTION:
+🧠 Quiz part 2! 3 naye tech sawal, 3 second each.
+Score comment karo: 0, 1, 2 ya 3 👇
+👤 Part 1 profile pe hai
+#techquiz #quiz #techfacts #cybersafety #battery #techindia #techwithshoy
+
+======================================================================
+REEL F · Touchscreen: glove se kyun nahi chalta?
+Files: VL_F_touchscreen_glove_NO_VOICE.mp4 / VOICED_F_touchscreen_glove.mp4
+======================================================================
+
+▶ PASTE INTO ELEVENLABS:
+
+Glove पहन के phone चलाओ... कुछ नहीं होता। पर उंगली लगाते ही चल जाता है। क्यों?
+क्योंकि screen तुम्हारा touch महसूस नहीं करती। वो तुम्हारी body की बिजली महसूस करती है।
+Glass के नीचे, एक invisible grid होती है: पतली transparent तारों की, rows और columns में।
+ये grid एक छोटा सा electric field बनाती है।
+तुम्हारी उंगली conductive है। पास आते ही, वो उस जगह का charge थोड़ा खींच लेती है।
+Phone का chip, हर row और column को बहुत तेज़ी से scan करता है, और देखता है: कहाँ बदलाव हुआ।
+बदलाव का center निकालो... और मिल गया exact touch point। दो उंगलियाँ? दो points। इसीलिए zoom होता है।
+Glove कपड़ा है, insulator। Charge आगे जाता ही नहीं। इसीलिए touch gloves में conductive धागे होते हैं।
+और screen गीली हो, तो पानी भी charge खींचता है। Phone को लगता है तुम touch कर रहे हो: ghost touch।
+ऐसे ही रोज़ की tech के secrets के लिए follow करो। और उस दोस्त को भेजो, जो सर्दी में glove उतार के phone चलाता है।
+
+▶ TIMING:
+Total video: 60.6 s · voice ends ~57.8 s
+
+[0:00.25 → 0:05.05]  Glove पहन के phone चलाओ... कुछ नहीं होता। पर उंगली लगाते ही चल जाता है। क्यों?
+[0:05.55 → 0:10.80]  क्योंकि screen तुम्हारा touch महसूस नहीं करती। वो तुम्हारी body की बिजली महसूस करती है।
+[0:11.00 → 0:17.27]  Glass के नीचे, एक invisible grid होती है: पतली transparent तारों की, rows और columns में।
+[0:17.47 → 0:20.07]  ये grid एक छोटा सा electric field बनाती है।
+[0:20.27 → 0:25.55]  तुम्हारी उंगली conductive है। पास आते ही, वो उस जगह का charge थोड़ा खींच लेती है।
+[0:25.75 → 0:31.11]  Phone का chip, हर row और column को बहुत तेज़ी से scan करता है, और देखता है: कहाँ बदलाव हुआ।
+[0:31.31 → 0:37.81]  बदलाव का center निकालो... और मिल गया exact touch point। दो उंगलियाँ? दो points। इसीलिए zoom होता है।
+[0:38.01 → 0:44.76]  Glove कपड़ा है, insulator। Charge आगे जाता ही नहीं। इसीलिए touch gloves में conductive धागे होते हैं।
+[0:44.96 → 0:50.90]  और screen गीली हो, तो पानी भी charge खींचता है। Phone को लगता है तुम touch कर रहे हो: ghost touch।
+[0:51.10 → 0:57.80]  ऐसे ही रोज़ की tech के secrets के लिए follow करो। और उस दोस्त को भेजो, जो सर्दी में glove उतार के phone चलाता है।
+
+▶ CAPTION:
+🧤 Glove pehen ke phone nahi chalta, par ungli se chal jaata hai. Kyun? 🤯
+Screen touch nahi, tumhari body ki BIJLI mehsoos karti hai ⚡
+📤 Us dost ko bhejo jo sardi mein glove utaar ke phone chalata hai
+#touchscreen #howitworks #techexplained #science #techfacts #techindia #techwithshoy
+
+======================================================================
+REEL G · Clinic: patient aaya hi nahi? (Business)
+Files: VL_G_clinic_reminders_NO_VOICE.mp4 / VOICED_G_clinic_reminders.mp4
+======================================================================
+
+▶ PASTE INTO ELEVENLABS:
+
+Doctor साहब, appointment book हुई... और patient आया ही नहीं? Slot खाली, time बर्बाद।
+अक्सर patient भूल जाता है। या plan बदल गया, पर बताया नहीं।
+Solution simple है: automatic WhatsApp reminders।
+Booking होते ही: confirmation message, date, time और location के साथ।
+एक दिन पहले: reminder, एक button के साथ: आ रहे हैं, या reschedule।
+दो घंटे पहले: एक और छोटा reminder।
+किसी ने cancel किया? Waiting list वाले patient को तुरंत खाली slot का message।
+और visit के बाद: follow-up और review का link। सब automatic, staff को कुछ नहीं करना।
+Clinic, salon, coaching, gym... जहाँ भी appointment है, ये काम करता है।
+अपने clinic के लिए चाहिए? Comment करो CLINIC, या सीधा DM करो। और किसी doctor दोस्त को भेजो।
+
+▶ TIMING:
+Total video: 48.7 s · voice ends ~45.9 s
+
+[0:00.25 → 0:05.48]  Doctor साहब, appointment book हुई... और patient आया ही नहीं? Slot खाली, time बर्बाद।
+[0:05.98 → 0:10.01]  अक्सर patient भूल जाता है। या plan बदल गया, पर बताया नहीं।
+[0:10.21 → 0:13.29]  Solution simple है: automatic WhatsApp reminders।
+[0:13.49 → 0:17.78]  Booking होते ही: confirmation message, date, time और location के साथ।
+[0:17.98 → 0:22.27]  एक दिन पहले: reminder, एक button के साथ: आ रहे हैं, या reschedule।
+[0:22.47 → 0:24.97]  दो घंटे पहले: एक और छोटा reminder।
+[0:25.17 → 0:29.54]  किसी ने cancel किया? Waiting list वाले patient को तुरंत खाली slot का message।
+[0:29.74 → 0:34.90]  और visit के बाद: follow-up और review का link। सब automatic, staff को कुछ नहीं करना।
+[0:35.10 → 0:39.76]  Clinic, salon, coaching, gym... जहाँ भी appointment है, ये काम करता है।
+[0:39.96 → 0:45.94]  अपने clinic के लिए चाहिए? Comment करो CLINIC, या सीधा DM करो। और किसी doctor दोस्त को भेजो।
+
+▶ CAPTION:
+🩺 Appointment book hui, patient aaya hi nahi? 😤
+Auto WhatsApp reminders: booking → 1 din pehle → 2 ghante pehle → waitlist → review
+💬 Comment "CLINIC", free plan DM mein · ya seedha DM
+📤 Kisi doctor dost ko bhejo
+#clinic #doctors #whatsappautomation #healthcare #smallbusiness #automation #techwithshoy
+
+======================================================================
+REEL H · 5 tech myths (Myth vs Fact)
+Files: VL_H_5_tech_myths_NO_VOICE.mp4 / VOICED_H_5_tech_myths.mp4
+======================================================================
+
+▶ PASTE INTO ELEVENLABS:
+
+ये पाँच tech बातें सब मानते हैं... पर ज़्यादातर गलत हैं। देखो तुम कितनी मानते थे।
+पहली: ज़्यादा megapixel मतलब better camera।
+Myth! Sensor का size, lens और processing ज़्यादा matter करते हैं।
+दूसरी: apps बंद करते रहो, battery बचेगी।
+Myth! Phone खुद background apps संभालता है। बार बार खोलने में ज़्यादा battery जाती है।
+तीसरी: full signal bars मतलब fast internet।
+Myth! Bars सिर्फ़ signal की strength है। Tower पे भीड़ हो, तो speed फिर भी slow।
+चौथी: dark mode battery बचाता है।
+आधा सच! OLED screen पे हाँ, LCD screen पे लगभग नहीं।
+पाँचवी: iPhone और Mac को virus नहीं लगता।
+Myth! कम होता है, पर malware और phishing सब पे होते हैं।
+कितने myths तुम भी मानते थे? Comment में number लिखो।
+और ये reel उस दोस्त को भेजो, जो हर रात सारे apps बंद करता है। Follow करो, और myths आ रहे हैं।
+
+▶ TIMING:
+Total video: 54.9 s · voice ends ~52.1 s
+
+[0:00.25 → 0:05.14]  ये पाँच tech बातें सब मानते हैं... पर ज़्यादातर गलत हैं। देखो तुम कितनी मानते थे।
+[0:05.34 → 0:07.82]  पहली: ज़्यादा megapixel मतलब better camera।
+[0:08.02 → 0:12.12]  Myth! Sensor का size, lens और processing ज़्यादा matter करते हैं।
+[0:12.32 → 0:15.26]  दूसरी: apps बंद करते रहो, battery बचेगी।
+[0:15.46 → 0:20.92]  Myth! Phone खुद background apps संभालता है। बार बार खोलने में ज़्यादा battery जाती है।
+[0:21.12 → 0:23.59]  तीसरी: full signal bars मतलब fast internet।
+[0:23.79 → 0:29.09]  Myth! Bars सिर्फ़ signal की strength है। Tower पे भीड़ हो, तो speed फिर भी slow।
+[0:29.29 → 0:31.29]  चौथी: dark mode battery बचाता है।
+[0:31.49 → 0:35.66]  आधा सच! OLED screen पे हाँ, LCD screen पे लगभग नहीं।
+[0:35.86 → 0:38.55]  पाँचवी: iPhone और Mac को virus नहीं लगता।
+[0:38.75 → 0:42.40]  Myth! कम होता है, पर malware और phishing सब पे होते हैं।
+[0:42.60 → 0:45.60]  कितने myths तुम भी मानते थे? Comment में number लिखो।
+[0:45.80 → 0:52.14]  और ये reel उस दोस्त को भेजो, जो हर रात सारे apps बंद करता है। Follow करो, और myths आ रहे हैं।
+
+▶ CAPTION:
+🤯 5 tech baatein jo sab maante hain... par zyadatar GALAT hain!
+Kitne myths tum bhi maante the? Comment mein number 👇
+📤 Us dost ko bhejo jo har raat saare apps band karta hai 😅
+#techmyths #mythvsfact #techfacts #smartphone #battery #techindia #techwithshoy
+
+######################################################################
+BATCH 3 (I–L)
+######################################################################
+
+======================================================================
+REEL K · Quiz part 3
+Files: VOICED_K_tech_quiz_part3.mp4 (+ VL_..._NO_VOICE)
+======================================================================
+
+▶ PASTE INTO ELEVENLABS:
+
+Quiz part तीन! तीन सवाल, तीन second। Score comment में।
+सवाल एक: phone पानी में गिरा। चावल में डालने से सूख जाएगा?
+नहीं! चावल से कोई खास फ़ायदा नहीं, उल्टा dust अंदर जा सकता है। Phone बंद करो, और खुली हवा में सूखने दो।
+सवाल दो: Bluetooth on रखने से battery जल्दी खत्म होती है?
+आज के phones में, ज़्यादा नहीं। Bluetooth low energy बहुत कम power लेता है।
+सवाल तीन: 5G phone है, तो हमेशा 5G मिलेगा?
+नहीं! Area में 5G network होना चाहिए, और plan भी support करे। वरना phone 4G पे ही चलेगा।
+कितने सही हुए? Comment करो zero से तीन। Part एक और दो profile पे हैं।
+
+▶ TIMING:
+Total video: 51.0 s · voice ends ~48.3 s
+
+[0:00.25 → 0:04.45]  Quiz part तीन! तीन सवाल, तीन second। Score comment में।
+[0:04.65 → 0:08.37]  सवाल एक: phone पानी में गिरा। चावल में डालने से सूख जाएगा?
+[0:11.57 → 0:19.16]  नहीं! चावल से कोई खास फ़ायदा नहीं, उल्टा dust अंदर जा सकता है। Phone बंद करो, और खुली हवा में सूखने दो।
+[0:19.36 → 0:22.71]  सवाल दो: Bluetooth on रखने से battery जल्दी खत्म होती है?
+[0:25.91 → 0:30.69]  आज के phones में, ज़्यादा नहीं। Bluetooth low energy बहुत कम power लेता है।
+[0:30.89 → 0:33.80]  सवाल तीन: 5G phone है, तो हमेशा 5G मिलेगा?
+[0:37.00 → 0:43.66]  नहीं! Area में 5G network होना चाहिए, और plan भी support करे। वरना phone 4G पे ही चलेगा।
+[0:43.86 → 0:48.25]  कितने सही हुए? Comment करो zero से तीन। Part एक और दो profile पे हैं।
+
+▶ CAPTION:
+🧠 Quiz part 3! Chawal, Bluetooth aur 5G: kitne sahi?
+Score comment karo 0–3 👇
+👤 Part 1 & 2 profile pe
+#techquiz #quiz #techfacts #5g #bluetooth #techindia #techwithshoy
+
+======================================================================
+REEL I · Card mein battery nahi, phir bhi tap se payment?
+Files: VOICED_I_card_tap_no_battery.mp4 (+ VL_..._NO_VOICE)
+======================================================================
+
+▶ PASTE INTO ELEVENLABS:
+
+तुम्हारे card में battery नहीं है... फिर भी tap करते ही payment हो जाता है। Power कहाँ से आता है?
+Card के अंदर एक छोटा chip है, और पूरे card में घूमता हुआ एक पतला तार: antenna coil।
+Machine एक invisible magnetic field बनाती है।
+Card पास आया, field coil से गुज़री... और coil में current बन गया। वही chip को on कर देता है।
+इसे कहते हैं induction। Wireless charging भी इसी principle पे चलती है।
+Chip on होते ही, वो field को हल्का सा बदल के data वापस भेजता है।
+Range सिर्फ़ कुछ centimetre। इसीलिए card को machine के बिल्कुल पास लाना पड़ता है।
+और हर payment पे chip एक नया one-time code बनाता है। Copy करके दोबारा use करना बहुत मुश्किल।
+Phone से tap करते हो? वहाँ phone का NFC chip यही काम करता है।
+ऐसे ही tech secrets के लिए follow करो। और उस दोस्त को भेजो, जो सोचता था card में battery है।
+
+▶ TIMING:
+Total video: 51.7 s · voice ends ~48.9 s
+
+[0:00.25 → 0:05.25]  तुम्हारे card में battery नहीं है... फिर भी tap करते ही payment हो जाता है। Power कहाँ से आता है?
+[0:05.75 → 0:11.46]  Card के अंदर एक छोटा chip है, और पूरे card में घूमता हुआ एक पतला तार: antenna coil।
+[0:11.66 → 0:14.11]  Machine एक invisible magnetic field बनाती है।
+[0:14.31 → 0:19.55]  Card पास आया, field coil से गुज़री... और coil में current बन गया। वही chip को on कर देता है।
+[0:19.75 → 0:24.18]  इसे कहते हैं induction। Wireless charging भी इसी principle पे चलती है।
+[0:24.38 → 0:28.47]  Chip on होते ही, वो field को हल्का सा बदल के data वापस भेजता है।
+[0:28.67 → 0:33.55]  Range सिर्फ़ कुछ centimetre। इसीलिए card को machine के बिल्कुल पास लाना पड़ता है।
+[0:33.75 → 0:39.21]  और हर payment पे chip एक नया one-time code बनाता है। Copy करके दोबारा use करना बहुत मुश्किल।
+[0:39.41 → 0:43.35]  Phone से tap करते हो? वहाँ phone का NFC chip यही काम करता है।
+[0:43.55 → 0:48.92]  ऐसे ही tech secrets के लिए follow करो। और उस दोस्त को भेजो, जो सोचता था card में battery है।
+
+▶ CAPTION:
+💳 Card mein battery nahi… phir bhi TAP karte hi payment? 🤯
+Machine ka magnetic field hi card ko power deta hai ⚡ (induction)
+📤 Us dost ko bhejo jo sochta tha card mein battery hai
+#nfc #contactless #tapandpay #howitworks #techexplained #techindia #techwithshoy
+
+======================================================================
+REEL J · Restaurant: khana 🔥, rating 3.8?
+Files: VOICED_J_restaurant_reviews.mp4 (+ VL_..._NO_VOICE)
+======================================================================
+
+▶ PASTE INTO ELEVENLABS:
+
+खाना ज़बरदस्त... पर Google पे rating 3.8? नए customers वही देख के आगे बढ़ जाते हैं।
+Problem ये नहीं कि लोग खुश नहीं हैं। Problem ये है कि खुश customer अक्सर review लिखता ही नहीं।
+नाराज़ customer खुद ढूँढ के review लिखता है। खुश वाला बस चला जाता है।
+Fix: हर customer के लिए review देना आसान बना दो।
+एक: हर table पे QR stand। Scan करो, सीधा review page।
+दो: bill के साथ WhatsApp पे thank-you message, review link के साथ।
+तीन: हर review का reply करो। अच्छे का भी, बुरे का भी। नए customers ये देखते हैं।
+और ध्यान रखो: fake reviews, या review के बदले discount, बिल्कुल नहीं। Google की policy के खिलाफ़ है।
+ये पूरा system, QR, WhatsApp message और review alerts, हम set करते हैं।
+Comment करो REVIEW, setup की details भेजता हूँ। और किसी restaurant वाले दोस्त को भेजो।
+
+▶ TIMING:
+Total video: 54.0 s · voice ends ~51.2 s
+
+[0:00.25 → 0:05.83]  खाना ज़बरदस्त... पर Google पे rating 3.8? नए customers वही देख के आगे बढ़ जाते हैं।
+[0:06.33 → 0:11.72]  Problem ये नहीं कि लोग खुश नहीं हैं। Problem ये है कि खुश customer अक्सर review लिखता ही नहीं।
+[0:11.92 → 0:16.27]  नाराज़ customer खुद ढूँढ के review लिखता है। खुश वाला बस चला जाता है।
+[0:16.47 → 0:19.30]  Fix: हर customer के लिए review देना आसान बना दो।
+[0:19.50 → 0:23.89]  एक: हर table पे QR stand। Scan करो, सीधा review page।
+[0:24.09 → 0:27.92]  दो: bill के साथ WhatsApp पे thank-you message, review link के साथ।
+[0:28.12 → 0:33.90]  तीन: हर review का reply करो। अच्छे का भी, बुरे का भी। नए customers ये देखते हैं।
+[0:34.10 → 0:40.35]  और ध्यान रखो: fake reviews, या review के बदले discount, बिल्कुल नहीं। Google की policy के खिलाफ़ है।
+[0:40.55 → 0:45.62]  ये पूरा system, QR, WhatsApp message और review alerts, हम set करते हैं।
+[0:45.82 → 0:51.17]  Comment करो REVIEW, setup की details भेजता हूँ। और किसी restaurant वाले दोस्त को भेजो।
+
+▶ CAPTION:
+🍛 Khana zabardast, par Google pe 3.8? 😬
+Khush customer review likhta hi nahi. Fix: har customer ke liye review aasaan banao (QR + WhatsApp + reply)
+⚠️ Fake reviews / discount for review = Google policy ke khilaf
+💬 Comment "REVIEW", setup details DM mein
+#restaurant #googlereviews #restaurantmarketing #smallbusiness #foodbusiness #techwithshoy
+
+======================================================================
+REEL L · Fast charging asli mein kaise?
+Files: VOICED_L_fast_charging.mp4 (+ VL_..._NO_VOICE)
+======================================================================
+
+▶ PASTE INTO ELEVENLABS:
+
+एक charger से phone आधे घंटे में आधा भर जाता है... दूसरे से घंटों लग जाते हैं। फ़र्क क्या है?
+Power का formula simple है: volt गुणा ampere।
+Normal charger: पाँच volt, दो ampere। दस watt।
+Fast charger voltage बढ़ा देता है: नौ, बारह, या बीस volt तक। Watt कई गुना।
+पर charger ज़बरदस्ती नहीं करता। पहले phone और charger बात करते हैं: तुम कितना ले सकते हो?
+इस बात-चीत को कहते हैं Power Delivery protocol। Phone जितना बोले, charger उतना ही देता है।
+इसीलिए zero से पचास percent बहुत fast होता है... और अस्सी के बाद charging slow हो जाती है, battery को बचाने के लिए।
+और सबसे बड़ा दुश्मन: गर्मी। Phone गरम हुआ, तो speed खुद कम हो जाती है।
+गलत या सस्ता charger लगाया? Phone safe रहने के लिए slow charging पे चला जाता है।
+ऐसे ही tech secrets के लिए follow करो। और उस दोस्त को भेजो, जिसका phone पूरा दिन charging पे रहता है।
+
+▶ TIMING:
+Total video: 55.7 s · voice ends ~52.9 s
+
+[0:00.25 → 0:05.65]  एक charger से phone आधे घंटे में आधा भर जाता है... दूसरे से घंटों लग जाते हैं। फ़र्क क्या है?
+[0:06.15 → 0:08.94]  Power का formula simple है: volt गुणा ampere।
+[0:09.14 → 0:12.98]  Normal charger: पाँच volt, दो ampere। दस watt।
+[0:13.18 → 0:18.89]  Fast charger voltage बढ़ा देता है: नौ, बारह, या बीस volt तक। Watt कई गुना।
+[0:19.09 → 0:24.00]  पर charger ज़बरदस्ती नहीं करता। पहले phone और charger बात करते हैं: तुम कितना ले सकते हो?
+[0:24.20 → 0:29.93]  इस बात-चीत को कहते हैं Power Delivery protocol। Phone जितना बोले, charger उतना ही देता है।
+[0:30.13 → 0:36.65]  इसीलिए zero से पचास percent बहुत fast होता है... और अस्सी के बाद charging slow हो जाती है, battery को बचाने के लिए।
+[0:36.85 → 0:41.47]  और सबसे बड़ा दुश्मन: गर्मी। Phone गरम हुआ, तो speed खुद कम हो जाती है।
+[0:41.67 → 0:46.64]  गलत या सस्ता charger लगाया? Phone safe रहने के लिए slow charging पे चला जाता है।
+[0:46.84 → 0:52.86]  ऐसे ही tech secrets के लिए follow करो। और उस दोस्त को भेजो, जिसका phone पूरा दिन charging पे रहता है।
+
+▶ CAPTION:
+⚡ Ek charger 30 min mein 50%, doosra ghanton? Farq kya hai?
+Volt × Amp, aur phone-charger ki 'baat-cheet' (Power Delivery) 🤝
+📤 Us dost ko bhejo jiska phone poora din charging pe rehta hai
+#fastcharging #charger #battery #howitworks #techexplained #techindia #techwithshoy
+
+######################################################################
+BATCH 4 (M–P)
+######################################################################
+
+======================================================================
+REEL M · Myth vs Fact part 2
+Files: VOICED_M_tech_myths_part2.mp4 (+ VL_..._NO_VOICE)
+======================================================================
+
+▶ PASTE INTO ELEVENLABS:
+
+Myth versus fact, part दो! ये पाँच बातें भी लगभग सब मानते हैं।
+पहली: phone को हमेशा सौ percent तक charge करना ज़रूरी है।
+Myth! बीच-बीच में थोड़ा charge करना बिल्कुल ठीक है। Lithium battery को इससे कोई नुकसान नहीं।
+दूसरी: ज़्यादा RAM मतलब हमेशा fast phone।
+Myth! Processor, storage की speed और software ज़्यादा matter करते हैं। ज़रूरत से ज़्यादा RAM का फ़ायदा कम।
+तीसरी: airplane mode में Wi-Fi नहीं चल सकता।
+Myth! Airplane mode on करके भी तुम Wi-Fi और Bluetooth वापस on कर सकते हो।
+चौथी: VPN लगाओ, तो internet पे पूरी तरह anonymous।
+Myth! VPN company तुम्हारा traffic देख सकती है, और login या cookies से sites तुम्हें फिर भी पहचान लेती हैं।
+पाँचवी: magnet पास लाया, तो phone खराब।
+आधा सच! Storage को आम magnets से कुछ नहीं होता। बस compass थोड़ी देर confuse हो सकता है।
+कितने myths तुम भी मानते थे? Comment में number लिखो।
+Part एक profile पे है। और ये reel उस दोस्त को भेजो, जो हर बार सौ percent का wait करता है।
+
+▶ TIMING:
+Total video: 63.3 s · voice ends ~60.5 s
+
+[0:00.25 → 0:04.39]  Myth versus fact, part दो! ये पाँच बातें भी लगभग सब मानते हैं।
+[0:04.59 → 0:07.60]  पहली: phone को हमेशा सौ percent तक charge करना ज़रूरी है।
+[0:07.80 → 0:13.68]  Myth! बीच-बीच में थोड़ा charge करना बिल्कुल ठीक है। Lithium battery को इससे कोई नुकसान नहीं।
+[0:13.88 → 0:16.42]  दूसरी: ज़्यादा RAM मतलब हमेशा fast phone।
+[0:16.62 → 0:23.48]  Myth! Processor, storage की speed और software ज़्यादा matter करते हैं। ज़रूरत से ज़्यादा RAM का फ़ायदा कम।
+[0:23.68 → 0:26.37]  तीसरी: airplane mode में Wi-Fi नहीं चल सकता।
+[0:26.57 → 0:32.11]  Myth! Airplane mode on करके भी तुम Wi-Fi और Bluetooth वापस on कर सकते हो।
+[0:32.31 → 0:35.73]  चौथी: VPN लगाओ, तो internet पे पूरी तरह anonymous।
+[0:35.93 → 0:42.75]  Myth! VPN company तुम्हारा traffic देख सकती है, और login या cookies से sites तुम्हें फिर भी पहचान लेती हैं।
+[0:42.95 → 0:45.26]  पाँचवी: magnet पास लाया, तो phone खराब।
+[0:45.46 → 0:51.33]  आधा सच! Storage को आम magnets से कुछ नहीं होता। बस compass थोड़ी देर confuse हो सकता है।
+[0:51.53 → 0:54.57]  कितने myths तुम भी मानते थे? Comment में number लिखो।
+[0:54.77 → 1:00.47]  Part एक profile पे है। और ये reel उस दोस्त को भेजो, जो हर बार सौ percent का wait करता है।
+
+▶ CAPTION:
+🤯 Myth vs Fact part 2! 100% charge, RAM, airplane mode, VPN, magnet…
+Kitne myths tum bhi maante the? Comment mein number 👇
+👤 Part 1 profile pe
+#techmyths #mythvsfact #techfacts #vpn #smartphone #techindia #techwithshoy
+
+======================================================================
+REEL N · Noise cancelling kaise kaam karta hai?
+Files: VOICED_N_noise_cancelling.mp4 (+ VL_..._NO_VOICE)
+======================================================================
+
+▶ PASTE INTO ELEVENLABS:
+
+Plane का शोर, AC की घूँ... headphone on किया, और सब गायब। ये magic कैसे?
+आवाज़ असल में हवा की लहरें हैं। ऊपर, नीचे, ऊपर, नीचे।
+Headphone के बाहर छोटे microphones हैं। वो बाहर का शोर सुनते हैं।
+Chip उस शोर की बिल्कुल उल्टी लहर बनाता है। जहाँ शोर ऊपर, वहाँ ये नीचे।
+दोनों लहरें मिलती हैं... और एक दूसरे को खत्म कर देती हैं। इसे कहते हैं destructive interference।
+ये सब बहुत तेज़ी से होता है, लगातार, हर पल।
+इसीलिए engine की घूँ जैसी लगातार आवाज़ सबसे अच्छे से cancel होती है।
+पर अचानक वाली आवाज़ें, जैसे किसी का बोलना या horn, पूरी तरह cancel नहीं होतीं।
+और transparency mode? वही mics बाहर की आवाज़ अंदर भेज देते हैं, ताकि तुम सुन सको।
+ऐसे ही tech secrets के लिए follow करो। और उस दोस्त को भेजो, जो metro में बिना headphone नहीं चलता।
+
+▶ TIMING:
+Total video: 53.2 s · voice ends ~50.4 s
+
+[0:00.25 → 0:05.43]  Plane का शोर, AC की घूँ... headphone on किया, और सब गायब। ये magic कैसे?
+[0:05.93 → 0:10.34]  आवाज़ असल में हवा की लहरें हैं। ऊपर, नीचे, ऊपर, नीचे।
+[0:10.54 → 0:14.48]  Headphone के बाहर छोटे microphones हैं। वो बाहर का शोर सुनते हैं।
+[0:14.68 → 0:19.52]  Chip उस शोर की बिल्कुल उल्टी लहर बनाता है। जहाँ शोर ऊपर, वहाँ ये नीचे।
+[0:19.72 → 0:25.38]  दोनों लहरें मिलती हैं... और एक दूसरे को खत्म कर देती हैं। इसे कहते हैं destructive interference।
+[0:25.58 → 0:28.78]  ये सब बहुत तेज़ी से होता है, लगातार, हर पल।
+[0:28.98 → 0:32.98]  इसीलिए engine की घूँ जैसी लगातार आवाज़ सबसे अच्छे से cancel होती है।
+[0:33.18 → 0:38.48]  पर अचानक वाली आवाज़ें, जैसे किसी का बोलना या horn, पूरी तरह cancel नहीं होतीं।
+[0:38.68 → 0:44.38]  और transparency mode? वही mics बाहर की आवाज़ अंदर भेज देते हैं, ताकि तुम सुन सको।
+[0:44.58 → 0:50.44]  ऐसे ही tech secrets के लिए follow करो। और उस दोस्त को भेजो, जो metro में बिना headphone नहीं चलता।
+
+▶ CAPTION:
+🎧 Headphone on kiya aur shor gayab… magic? Nahi, physics! 🌊
+Shor ki ULTI lehar = sannata (destructive interference)
+📤 Us dost ko bhejo jo metro mein bina headphone nahi chalta
+#noisecancelling #anc #headphones #howitworks #physics #techexplained #techwithshoy
+
+======================================================================
+REEL O · Coaching: enquiry aayi, admission nahi? (Business)
+Files: VOICED_O_coaching_admissions.mp4 (+ VL_..._NO_VOICE)
+======================================================================
+
+▶ PASTE INTO ELEVENLABS:
+
+Coaching वालो: enquiry तो खूब आती है... पर admission कम। बाकी students कहाँ गए?
+ज़्यादातर बार गलती एक ही होती है: enquiry के बाद follow-up नहीं हुआ।
+Parent ने call किया, नंबर किसी copy में लिखा, और बात वहीं खत्म।
+Fix: हर enquiry एक system में।
+Form, call या Instagram, कहीं से भी आए, सीधा एक list में, नाम और course के साथ।
+तुरंत WhatsApp पे auto-reply: fees, timing, और demo class का link।
+दो दिन बाद reminder: demo class कब attend करोगे?
+Demo के बाद counsellor को alert: इस student से बात करो।
+और हर हफ़्ते report: कितनी enquiry, कितने demo, कितने admission।
+अपनी coaching के लिए चाहिए? Comment करो ADMISSION, या सीधा DM करो। और किसी teacher दोस्त को भेजो।
+
+▶ TIMING:
+Total video: 46.7 s · voice ends ~43.9 s
+
+[0:00.25 → 0:05.01]  Coaching वालो: enquiry तो खूब आती है... पर admission कम। बाकी students कहाँ गए?
+[0:05.51 → 0:09.79]  ज़्यादातर बार गलती एक ही होती है: enquiry के बाद follow-up नहीं हुआ।
+[0:09.99 → 0:14.31]  Parent ने call किया, नंबर किसी copy में लिखा, और बात वहीं खत्म।
+[0:14.51 → 0:16.40]  Fix: हर enquiry एक system में।
+[0:16.60 → 0:22.42]  Form, call या Instagram, कहीं से भी आए, सीधा एक list में, नाम और course के साथ।
+[0:22.62 → 0:26.48]  तुरंत WhatsApp पे auto-reply: fees, timing, और demo class का link।
+[0:26.68 → 0:29.60]  दो दिन बाद reminder: demo class कब attend करोगे?
+[0:29.80 → 0:32.79]  Demo के बाद counsellor को alert: इस student से बात करो।
+[0:32.99 → 0:37.31]  और हर हफ़्ते report: कितनी enquiry, कितने demo, कितने admission।
+[0:37.51 → 0:43.93]  अपनी coaching के लिए चाहिए? Comment करो ADMISSION, या सीधा DM करो। और किसी teacher दोस्त को भेजो।
+
+▶ CAPTION:
+📚 Coaching walo: enquiry khoob, admission kam? Follow-up system ka kamaal 👇
+Enquiry list → auto-reply → demo reminder → counsellor alert → weekly report
+💬 Comment "ADMISSION", plan DM mein · ya seedha DM
+📤 Kisi teacher dost ko bhejo
+#coaching #education #admissions #whatsappautomation #tuition #smallbusiness #techwithshoy
+
+======================================================================
+REEL P · Company ko bhi tumhara password nahi pata (Hashing)
+Files: VOICED_P_password_hashing.mp4 (+ VL_..._NO_VOICE)
+======================================================================
+
+▶ PASTE INTO ELEVENLABS:
+
+तुम्हारा password company को भी नहीं पता... अगर वो company सही है। कैसे?
+अच्छी websites तुम्हारा password save ही नहीं करतीं। वो उसका hash save करती हैं।
+Hash एक one-way machine है। Password अंदर डालो, एक लंबा random सा code बाहर।
+उल्टा नहीं चलता। Code से password वापस निकालना practically नामुमकिन।
+और एक letter भी बदलो, तो पूरा code बदल जाता है।
+Login करते वक्त? तुम्हारे password का hash फिर से बनता है, और match किया जाता है। Match, तो अंदर।
+साथ में salt भी मिलाते हैं: हर user का अलग random टुकड़ा, ताकि दो same passwords का hash भी अलग हो।
+इसीलिए forgot password पे नया password बनाना पड़ता है। पुराना कोई दिखा ही नहीं सकता।
+और अगर कोई site तुम्हारा पुराना password email पे भेज दे? Red flag। मतलब वो plain text में save कर रही है।
+System design interview में ये सवाल आता है। Save करो, और उस दोस्त को भेजो, जो सब जगह एक ही password रखता है।
+
+▶ TIMING:
+Total video: 57.6 s · voice ends ~54.8 s
+
+[0:00.25 → 0:04.32]  तुम्हारा password company को भी नहीं पता... अगर वो company सही है। कैसे?
+[0:04.82 → 0:09.38]  अच्छी websites तुम्हारा password save ही नहीं करतीं। वो उसका hash save करती हैं।
+[0:09.58 → 0:14.76]  Hash एक one-way machine है। Password अंदर डालो, एक लंबा random सा code बाहर।
+[0:14.96 → 0:18.99]  उल्टा नहीं चलता। Code से password वापस निकालना practically नामुमकिन।
+[0:19.19 → 0:22.21]  और एक letter भी बदलो, तो पूरा code बदल जाता है।
+[0:22.41 → 0:28.86]  Login करते वक्त? तुम्हारे password का hash फिर से बनता है, और match किया जाता है। Match, तो अंदर।
+[0:29.06 → 0:35.33]  साथ में salt भी मिलाते हैं: हर user का अलग random टुकड़ा, ताकि दो same passwords का hash भी अलग हो।
+[0:35.53 → 0:40.80]  इसीलिए forgot password पे नया password बनाना पड़ता है। पुराना कोई दिखा ही नहीं सकता।
+[0:41.00 → 0:47.34]  और अगर कोई site तुम्हारा पुराना password email पे भेज दे? Red flag। मतलब वो plain text में save कर रही है।
+[0:47.54 → 0:54.77]  System design interview में ये सवाल आता है। Save करो, और उस दोस्त को भेजो, जो सब जगह एक ही password रखता है।
+
+▶ CAPTION:
+🔐 Tumhara password company ko bhi nahi pata (agar company sahi hai)!
+Hash = one-way machine · login = hash match · salt 🧂
+🚩 Site ne purana password email kiya? Red flag!
+💾 System design interview ke liye SAVE karo
+#systemdesign #cybersecurity #hashing #password #codinginterview #techindia #techwithshoy
+
+######################################################################
+BATCH 5 (Q–T)
+######################################################################
+
+======================================================================
+REEL Q · Wi-Fi deewar ke paar kaise? 2.4 vs 5 GHz
+Files: VOICED_Q_wifi_deewar_ke_paar.mp4 (+ VL_..._NO_VOICE)
+======================================================================
+
+▶ PASTE INTO ELEVENLABS:
+
+Router एक कमरे में... और signal दीवार के पार दूसरे कमरे तक। कैसे?
+Wi-Fi भी light जैसी एक wave है। बस आँख से नहीं दिखती: radio wave।
+दीवार इस wave के लिए पूरी बंद नहीं है। Wave का कुछ हिस्सा दीवार से निकल जाता है, कुछ अटक जाता है।
+हर दीवार के बाद signal थोड़ा कमज़ोर हो जाता है। Concrete और metal सबसे ज़्यादा रोकते हैं।
+Router दो तरह की wave भेजता है: 2.4 gigahertz और 5 gigahertz।
+2.4 दूर तक जाती है, दीवारों से बेहतर निकलती है, पर speed कम।
+5 gigahertz fast है, पर range कम, और दीवार में जल्दी कमज़ोर।
+इसीलिए router के पास हो, तो 5 use करो। दूर के कमरे में 2.4।
+और router को घर के बीच में, थोड़ा ऊपर रखो। Floor पे या अलमारी के अंदर नहीं।
+ऐसे tips के लिए follow करो। और उस दोस्त को भेजो, जिसका Wi-Fi सिर्फ़ एक कमरे में चलता है।
+
+▶ TIMING:
+Total video: 53.8 s · voice ends ~51.0 s
+
+[0:00.25 → 0:04.41]  Router एक कमरे में... और signal दीवार के पार दूसरे कमरे तक। कैसे?
+[0:04.91 → 0:09.42]  Wi-Fi भी light जैसी एक wave है। बस आँख से नहीं दिखती: radio wave।
+[0:09.62 → 0:15.86]  दीवार इस wave के लिए पूरी बंद नहीं है। Wave का कुछ हिस्सा दीवार से निकल जाता है, कुछ अटक जाता है।
+[0:16.06 → 0:21.42]  हर दीवार के बाद signal थोड़ा कमज़ोर हो जाता है। Concrete और metal सबसे ज़्यादा रोकते हैं।
+[0:21.62 → 0:26.32]  Router दो तरह की wave भेजता है: 2.4 gigahertz और 5 gigahertz।
+[0:26.52 → 0:31.22]  2.4 दूर तक जाती है, दीवारों से बेहतर निकलती है, पर speed कम।
+[0:31.42 → 0:35.30]  5 gigahertz fast है, पर range कम, और दीवार में जल्दी कमज़ोर।
+[0:35.50 → 0:40.19]  इसीलिए router के पास हो, तो 5 use करो। दूर के कमरे में 2.4।
+[0:40.39 → 0:45.11]  और router को घर के बीच में, थोड़ा ऊपर रखो। Floor पे या अलमारी के अंदर नहीं।
+[0:45.31 → 0:51.00]  ऐसे tips के लिए follow करो। और उस दोस्त को भेजो, जिसका Wi-Fi सिर्फ़ एक कमरे में चलता है।
+
+▶ CAPTION:
+📶 Router ek kamre mein, signal deewar ke paar kaise? 🤔
+2.4 GHz = door tak · 5 GHz = fast par paas · router beech mein + upar rakho
+📤 Us dost ko bhejo jiska Wi-Fi sirf ek kamre mein chalta hai
+#wifi #router #internet #techtips #howitworks #techindia #techwithshoy
+
+======================================================================
+REEL R · Quiz part 4
+Files: VOICED_R_tech_quiz_part4.mp4 (+ VL_..._NO_VOICE)
+======================================================================
+
+▶ PASTE INTO ELEVENLABS:
+
+Quiz part चार! तीन सवाल, तीन second। Score comment में।
+सवाल एक: battery जल्दी खत्म होती है, तो phone को freezer में रखने से ठीक हो जाएगी?
+बिल्कुल नहीं! ज़्यादा ठंड और अंदर बनने वाली नमी, battery और phone दोनों को नुकसान कर सकती है।
+सवाल दो: public जगह के USB charging port से phone का data खतरे में आ सकता है?
+हाँ, हो सकता है! इसे juice jacking कहते हैं। अपना charger और wall socket use करो, और अनजान device को allow मत करो।
+सवाल तीन: Wi-Fi का password बदलो, तो सारे connected devices बाहर हो जाते हैं?
+हाँ! सबको नया password डालना पड़ता है। Unknown लोग Wi-Fi चला रहे हों, तो यही सबसे आसान तरीका है।
+कितने सही हुए? Comment करो zero से तीन। बाकी parts profile पे हैं।
+
+▶ TIMING:
+Total video: 55.4 s · voice ends ~52.6 s
+
+[0:00.25 → 0:04.19]  Quiz part चार! तीन सवाल, तीन second। Score comment में।
+[0:04.39 → 0:08.76]  सवाल एक: battery जल्दी खत्म होती है, तो phone को freezer में रखने से ठीक हो जाएगी?
+[0:11.96 → 0:17.90]  बिल्कुल नहीं! ज़्यादा ठंड और अंदर बनने वाली नमी, battery और phone दोनों को नुकसान कर सकती है।
+[0:18.10 → 0:22.45]  सवाल दो: public जगह के USB charging port से phone का data खतरे में आ सकता है?
+[0:25.65 → 0:33.42]  हाँ, हो सकता है! इसे juice jacking कहते हैं। अपना charger और wall socket use करो, और अनजान device को allow मत करो।
+[0:33.62 → 0:38.01]  सवाल तीन: Wi-Fi का password बदलो, तो सारे connected devices बाहर हो जाते हैं?
+[0:41.21 → 0:48.06]  हाँ! सबको नया password डालना पड़ता है। Unknown लोग Wi-Fi चला रहे हों, तो यही सबसे आसान तरीका है।
+[0:48.26 → 0:52.58]  कितने सही हुए? Comment करो zero से तीन। बाकी parts profile पे हैं।
+
+▶ CAPTION:
+🧠 Quiz part 4! Freezer, public USB port aur Wi-Fi password: kitne sahi?
+Score comment karo 0–3 👇
+👤 Baaki parts profile pe
+#techquiz #quiz #cybersafety #juicejacking #techfacts #techindia #techwithshoy
+
+======================================================================
+REEL S · "Bhaiya price?" × 100: WhatsApp catalog (Business)
+Files: VOICED_S_whatsapp_catalog.mp4 (+ VL_..._NO_VOICE)
+======================================================================
+
+▶ PASTE INTO ELEVENLABS:
+
+हर customer पूछ रहा है: भैया, price क्या है? Photo भेजो... और आप दिन भर एक ही photo भेज रहे हो।
+इस काम में रोज़ घंटों निकल जाते हैं। और रात को आए message का जवाब सुबह तक।
+Fix: WhatsApp Business पे catalog।
+हर product: photo, price और detail, एक जगह। Customer खुद देख ले।
+Link एक बार share करो: status पे, Instagram bio में, या Google profile पे।
+Customer cart बनाके order भेजता है। आपको सीधा list मिलती है, क्या चाहिए।
+साथ में quick replies: location, timing, payment के लिए एक tap।
+और ज़्यादा orders हैं? तो bot: order confirm, payment link और delivery update, सब automatic।
+कपड़े, मिठाई, electronics, bakery... हर दुकान के लिए काम करता है।
+अपनी दुकान का catalog set करवाना है? Comment करो CATALOG, या DM करो। और किसी दुकान वाले दोस्त को भेजो।
+
+▶ TIMING:
+Total video: 52.5 s · voice ends ~49.7 s
+
+[0:00.25 → 0:05.83]  हर customer पूछ रहा है: भैया, price क्या है? Photo भेजो... और आप दिन भर एक ही photo भेज रहे हो।
+[0:06.33 → 0:10.86]  इस काम में रोज़ घंटों निकल जाते हैं। और रात को आए message का जवाब सुबह तक।
+[0:11.06 → 0:12.82]  Fix: WhatsApp Business पे catalog।
+[0:13.02 → 0:17.70]  हर product: photo, price और detail, एक जगह। Customer खुद देख ले।
+[0:17.90 → 0:22.93]  Link एक बार share करो: status पे, Instagram bio में, या Google profile पे।
+[0:23.13 → 0:28.49]  Customer cart बनाके order भेजता है। आपको सीधा list मिलती है, क्या चाहिए।
+[0:28.69 → 0:32.39]  साथ में quick replies: location, timing, payment के लिए एक tap।
+[0:32.59 → 0:38.36]  और ज़्यादा orders हैं? तो bot: order confirm, payment link और delivery update, सब automatic।
+[0:38.56 → 0:42.79]  कपड़े, मिठाई, electronics, bakery... हर दुकान के लिए काम करता है।
+[0:42.99 → 0:49.74]  अपनी दुकान का catalog set करवाना है? Comment करो CATALOG, या DM करो। और किसी दुकान वाले दोस्त को भेजो।
+
+▶ CAPTION:
+🛍️ Din bhar "bhaiya price?" ka jawab de rahe ho? Catalog banao!
+Photo + price ek jagah · 1 link har jagah · cart → order · quick replies · order bot
+💬 Comment "CATALOG", setup guide DM mein
+📤 Kisi dukaan wale dost ko bhejo
+#whatsappbusiness #smallbusiness #dukaan #onlinebusiness #catalog #automation #techwithshoy
+
+======================================================================
+REEL T · Tell me about yourself: 3-part formula (Career)
+Files: VOICED_T_tell_me_about_yourself.mp4 (+ VL_..._NO_VOICE)
+======================================================================
+
+▶ PASTE INTO ELEVENLABS:
+
+Interview का पहला सवाल: tell me about yourself... और यहीं आधे लोग अपनी पूरी life story सुना देते हैं।
+Interviewer तुम्हारी biography नहीं, एक trailer सुनना चाहता है। एक minute के आस पास।
+Formula है: Present, Past, Future।
+Present: अभी क्या कर रहे हो। जैसे: मैं final year computer science student हूँ, और web development करता हूँ।
+Past: वो चीज़ जो इस role से match करे। जैसे: मैंने तीन projects बनाए, और एक internship की, जहाँ मेरा feature live गया।
+Future: तुम यहाँ क्यों हो। जैसे: अब मैं real users के लिए product बनाना चाहता हूँ, इसीलिए ये role।
+मत बोलो: family background, hobbies की लंबी list, या resume line by line पढ़ना।
+और रटना मत। तीन points याद रखो, बाकी natural बोलो।
+Bonus: end में एक hook छोड़ो, जैसे अपना best project, ताकि अगला सवाल वहीं से आए।
+Interview से पहले save करो। और उस दोस्त को भेजो, जिसका interview इस हफ़्ते है।
+
+▶ TIMING:
+Total video: 57.9 s · voice ends ~55.1 s
+
+[0:00.25 → 0:06.16]  Interview का पहला सवाल: tell me about yourself... और यहीं आधे लोग अपनी पूरी life story सुना देते हैं।
+[0:06.66 → 0:12.23]  Interviewer तुम्हारी biography नहीं, एक trailer सुनना चाहता है। एक minute के आस पास।
+[0:12.43 → 0:14.82]  Formula है: Present, Past, Future।
+[0:15.02 → 0:21.31]  Present: अभी क्या कर रहे हो। जैसे: मैं final year computer science student हूँ, और web development करता हूँ।
+[0:21.51 → 0:28.90]  Past: वो चीज़ जो इस role से match करे। जैसे: मैंने तीन projects बनाए, और एक internship की, जहाँ मेरा feature live गया।
+[0:29.10 → 0:35.38]  Future: तुम यहाँ क्यों हो। जैसे: अब मैं real users के लिए product बनाना चाहता हूँ, इसीलिए ये role।
+[0:35.58 → 0:40.36]  मत बोलो: family background, hobbies की लंबी list, या resume line by line पढ़ना।
+[0:40.56 → 0:44.44]  और रटना मत। तीन points याद रखो, बाकी natural बोलो।
+[0:44.64 → 0:50.21]  Bonus: end में एक hook छोड़ो, जैसे अपना best project, ताकि अगला सवाल वहीं से आए।
+[0:50.41 → 0:55.06]  Interview से पहले save करो। और उस दोस्त को भेजो, जिसका interview इस हफ़्ते है।
+
+▶ CAPTION:
+🎤 "Tell me about yourself": biography nahi, TRAILER! 🎬
+Present → Past → Future + end mein ek hook 🎣
+💾 Interview se pehle SAVE karo
+📤 Us dost ko bhejo jiska interview is hafte hai
+#interviewtips #tellmeaboutyourself #freshers #placement #jobinterview #career #techwithshoy
+
+######################################################################
+BATCH 6 (U–X)
+######################################################################
+
+======================================================================
+REEL U · Video pehle blur, phir HD kyun?
+Files: VOICED_U_video_blur_to_hd.mp4 (+ VL_..._NO_VOICE)
+======================================================================
+
+▶ PASTE INTO ELEVENLABS:
+
+Video शुरू होते ही धुंधली... और दो second बाद अचानक HD। ये glitch नहीं, smart trick है।
+Server पे एक ही video कई quality में रखी होती है: 240p, 480p, 720p, 1080p।
+और हर video छोटे-छोटे टुकड़ों में कटी होती है, कुछ second के chunks।
+App हर chunk से पहले तुम्हारी internet speed नापता है।
+Speed कम? अगला chunk low quality का। Speed अच्छी? अगला HD।
+शुरू में speed पता नहीं होती, इसीलिए पहले low quality, ताकि video तुरंत चले।
+इसे कहते हैं adaptive bitrate streaming। Buffering कम, video चलती रहती है।
+Metro में quality गिरती है, Wi-Fi पे वापस HD: यही system काम कर रहा है।
+और data बचाना है? Settings में quality खुद low पे fix कर दो।
+ऐसे ही tech secrets के लिए follow करो। और उस दोस्त को भेजो, जो हर बार quality 1080 पे लगाता है।
+
+▶ TIMING:
+Total video: 53.2 s · voice ends ~50.4 s
+
+[0:00.25 → 0:05.81]  Video शुरू होते ही धुंधली... और दो second बाद अचानक HD। ये glitch नहीं, smart trick है।
+[0:06.31 → 0:13.22]  Server पे एक ही video कई quality में रखी होती है: 240p, 480p, 720p, 1080p।
+[0:13.42 → 0:17.26]  और हर video छोटे-छोटे टुकड़ों में कटी होती है, कुछ second के chunks।
+[0:17.46 → 0:20.39]  App हर chunk से पहले तुम्हारी internet speed नापता है।
+[0:20.59 → 0:25.21]  Speed कम? अगला chunk low quality का। Speed अच्छी? अगला HD।
+[0:25.41 → 0:30.34]  शुरू में speed पता नहीं होती, इसीलिए पहले low quality, ताकि video तुरंत चले।
+[0:30.54 → 0:35.27]  इसे कहते हैं adaptive bitrate streaming। Buffering कम, video चलती रहती है।
+[0:35.47 → 0:40.15]  Metro में quality गिरती है, Wi-Fi पे वापस HD: यही system काम कर रहा है।
+[0:40.35 → 0:44.04]  और data बचाना है? Settings में quality खुद low पे fix कर दो।
+[0:44.24 → 0:50.45]  ऐसे ही tech secrets के लिए follow करो। और उस दोस्त को भेजो, जो हर बार quality 1080 पे लगाता है।
+
+▶ CAPTION:
+📺 Video pehle blur, phir achanak HD? Glitch nahi, smart trick! 🧠
+Adaptive bitrate: chhote chunks + speed ke hisaab se quality
+📤 Us dost ko bhejo jo har baar 1080p lagata hai
+#streaming #youtube #videoquality #howitworks #techexplained #techindia #techwithshoy
+
+======================================================================
+REEL V · 1 ad = 50 messages: real estate lead bot (Business)
+Files: VOICED_V_property_lead_bot.mp4 (+ VL_..._NO_VOICE)
+======================================================================
+
+▶ PASTE INTO ELEVENLABS:
+
+एक property का ad डाला... और पचास लोग message कर रहे हैं। पर कौन सच में खरीदेगा?
+हर एक को call करना? पूरा दिन चला जाता है। और serious buyer wait करते करते कहीं और चला जाता है।
+Fix: WhatsApp पे lead qualifier bot।
+Message आते ही bot तीन सवाल पूछता है: budget कितना, कौनसा area, और कब तक लेना है।
+हर जवाब के हिसाब से lead को tag मिलता है: hot, warm या cold।
+Hot lead? तुरंत आपको alert, और bot site visit का slot book कर देता है।
+Warm और cold leads को brochure, photos और price list automatic।
+और सब एक sheet में: नाम, budget, area, status। कुछ भी भूलना नहीं।
+Builders, brokers, rental agents... सबके लिए काम करता है।
+अपने लिए bot चाहिए? Comment करो PROPERTY, या DM करो। और किसी property वाले दोस्त को भेजो।
+
+▶ TIMING:
+Total video: 50.2 s · voice ends ~47.4 s
+
+[0:00.25 → 0:05.19]  एक property का ad डाला... और पचास लोग message कर रहे हैं। पर कौन सच में खरीदेगा?
+[0:05.69 → 0:11.45]  हर एक को call करना? पूरा दिन चला जाता है। और serious buyer wait करते करते कहीं और चला जाता है।
+[0:11.65 → 0:13.79]  Fix: WhatsApp पे lead qualifier bot।
+[0:13.99 → 0:19.73]  Message आते ही bot तीन सवाल पूछता है: budget कितना, कौनसा area, और कब तक लेना है।
+[0:19.93 → 0:23.68]  हर जवाब के हिसाब से lead को tag मिलता है: hot, warm या cold।
+[0:23.88 → 0:28.34]  Hot lead? तुरंत आपको alert, और bot site visit का slot book कर देता है।
+[0:28.54 → 0:32.63]  Warm और cold leads को brochure, photos और price list automatic।
+[0:32.83 → 0:37.71]  और सब एक sheet में: नाम, budget, area, status। कुछ भी भूलना नहीं।
+[0:37.91 → 0:41.22]  Builders, brokers, rental agents... सबके लिए काम करता है।
+[0:41.42 → 0:47.38]  अपने लिए bot चाहिए? Comment करो PROPERTY, या DM करो। और किसी property वाले दोस्त को भेजो।
+
+▶ CAPTION:
+🏠 Ek ad, 50 messages… kaun serious? 🤔
+WhatsApp bot: budget, area, timeline poochhe → 🔥 hot / 🌤️ warm / ❄️ cold → site visit book
+💬 Comment "PROPERTY", setup plan DM mein
+📤 Kisi property wale dost ko bhejo
+#realestate #propertydealer #realestateagent #whatsappautomation #leads #techwithshoy
+
+======================================================================
+REEL W · GitHub profile jo recruiter ko impress kare (Career)
+Files: VOICED_W_github_profile.mp4 (+ VL_..._NO_VOICE)
+======================================================================
+
+▶ PASTE INTO ELEVENLABS:
+
+Resume पे GitHub link डाल दिया... पर recruiter ने click किया, तो उसे क्या दिखेगा?
+खाली profile, या tutorial के copy projects? वहीं पे बात खत्म।
+चार चीज़ें ठीक करो।
+एक: profile README। एक line में तुम कौन हो, क्या बनाते हो, और कैसे contact करें।
+दो: अपने best तीन या चार projects pin करो। बाकी सब पीछे।
+तीन: हर project का README: क्या problem solve करता है, screenshot, और live link।
+Live link सबसे ज़रूरी। Code से पहले, चलता हुआ project दिखना चाहिए।
+चार: commit messages साफ़ लिखो। final final दो नहीं, login page पे validation add किया।
+और tutorial copy करने की जगह, एक छोटा real problem solve करो। वही interview में बात करने लायक होता है।
+Save करो, और उस दोस्त को भेजो, जिसका GitHub अभी खाली है।
+
+▶ TIMING:
+Total video: 49.3 s · voice ends ~46.5 s
+
+[0:00.25 → 0:04.40]  Resume पे GitHub link डाल दिया... पर recruiter ने click किया, तो उसे क्या दिखेगा?
+[0:04.90 → 0:09.01]  खाली profile, या tutorial के copy projects? वहीं पे बात खत्म।
+[0:09.21 → 0:10.48]  चार चीज़ें ठीक करो।
+[0:10.68 → 0:16.26]  एक: profile README। एक line में तुम कौन हो, क्या बनाते हो, और कैसे contact करें।
+[0:16.46 → 0:20.32]  दो: अपने best तीन या चार projects pin करो। बाकी सब पीछे।
+[0:20.52 → 0:25.35]  तीन: हर project का README: क्या problem solve करता है, screenshot, और live link।
+[0:25.55 → 0:29.87]  Live link सबसे ज़रूरी। Code से पहले, चलता हुआ project दिखना चाहिए।
+[0:30.07 → 0:35.48]  चार: commit messages साफ़ लिखो। final final दो नहीं, login page पे validation add किया।
+[0:35.68 → 0:42.33]  और tutorial copy करने की जगह, एक छोटा real problem solve करो। वही interview में बात करने लायक होता है।
+[0:42.53 → 0:46.51]  Save करो, और उस दोस्त को भेजो, जिसका GitHub अभी खाली है।
+
+▶ CAPTION:
+💼 Resume pe GitHub link… recruiter ko kya dikhega? 👀
+4 fixes: profile README · best projects pin · project README + LIVE link · saaf commits
+💾 SAVE karo · 📤 khaali-GitHub wale dost ko bhejo
+#github #freshers #placement #webdevelopment #coding #career #techwithshoy
+
+======================================================================
+REEL X · Fingerprint sensor kya dekhta hai?
+Files: VOICED_X_fingerprint_sensor.mp4 (+ VL_..._NO_VOICE)
+======================================================================
+
+▶ PASTE INTO ELEVENLABS:
+
+Phone ने तुम्हारी उंगली एक second से कम में पहचान ली... पर वो देखता क्या है?
+उंगली पे lines होती हैं: ridges, यानी उभार, और valleys, यानी गड्ढे। हर इंसान का pattern अलग।
+पुराने side या back sensors capacitive होते हैं: छोटे-छोटे cells, जो ridge और valley के charge का फ़र्क नापते हैं।
+Screen के अंदर वाले sensors: कुछ light से photo लेते हैं, कुछ ultrasonic आवाज़ से 3D map बनाते हैं।
+पर phone तुम्हारी उंगली की photo save नहीं करता।
+वो खास points निकालता है: जहाँ line खत्म होती है, जहाँ दो में बँट जाती है। इन्हें minutiae कहते हैं।
+इन points से एक mathematical template बनता है, और वो phone के secure chip में lock रहता है।
+अगली बार touch करो, नया template बनता है, और match होता है। Match, तो unlock।
+गीली या कटी हुई उंगली पे कभी-कभी fail होता है, क्योंकि pattern साफ़ नहीं मिलता।
+ऐसे ही tech secrets के लिए follow करो। और उस दोस्त को भेजो, जो हर बार try again देखता है।
+
+▶ TIMING:
+Total video: 57.3 s · voice ends ~54.5 s
+
+[0:00.25 → 0:04.00]  Phone ने तुम्हारी उंगली एक second से कम में पहचान ली... पर वो देखता क्या है?
+[0:04.50 → 0:11.04]  उंगली पे lines होती हैं: ridges, यानी उभार, और valleys, यानी गड्ढे। हर इंसान का pattern अलग।
+[0:11.24 → 0:17.65]  पुराने side या back sensors capacitive होते हैं: छोटे-छोटे cells, जो ridge और valley के charge का फ़र्क नापते हैं।
+[0:17.85 → 0:23.95]  Screen के अंदर वाले sensors: कुछ light से photo लेते हैं, कुछ ultrasonic आवाज़ से 3D map बनाते हैं।
+[0:24.15 → 0:26.77]  पर phone तुम्हारी उंगली की photo save नहीं करता।
+[0:26.97 → 0:33.16]  वो खास points निकालता है: जहाँ line खत्म होती है, जहाँ दो में बँट जाती है। इन्हें minutiae कहते हैं।
+[0:33.36 → 0:38.70]  इन points से एक mathematical template बनता है, और वो phone के secure chip में lock रहता है।
+[0:38.90 → 0:43.81]  अगली बार touch करो, नया template बनता है, और match होता है। Match, तो unlock।
+[0:44.01 → 0:48.76]  गीली या कटी हुई उंगली पे कभी-कभी fail होता है, क्योंकि pattern साफ़ नहीं मिलता।
+[0:48.96 → 0:54.47]  ऐसे ही tech secrets के लिए follow करो। और उस दोस्त को भेजो, जो हर बार try again देखता है।
+
+▶ CAPTION:
+👆 Phone tumhari ungli ki PHOTO save nahi karta! 🤯
+Ridges + valleys → minutiae points → math template → secure chip 🔒
+📤 Us dost ko bhejo jo har baar "try again" dekhta hai
+#fingerprint #biometrics #smartphone #howitworks #techexplained #techindia #techwithshoy

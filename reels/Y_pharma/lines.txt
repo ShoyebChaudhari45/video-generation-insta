@@ -1,0 +1,11 @@
+Medical store walo, dhyaan do! Ek naya rule aaya hai jisme har pharmacy ki website zaroori hai... aur zyaadatar log abhi bhi nahi jaante. [pause 0.3]
+UP FSDA ka order, 1 November se lagu: har retail pharmacy ki ek public website honi chahiye. Hospital pharmacies ki bhi.
+Website pe kya dikhana hai? Pharmacy ka naam, drug licence number, aur licence holder ki details.
+Pharmacist ka naam, registration number aur photo. Aur dukaan ka poora address.
+Medicine stock ki jaankari, aur wo har hafte update honi chahiye.
+Hospital pharmacies ko medicines ke price bhi dikhane hain: kharid price aur bikri price, dono.
+Aur billing counter pe website ka address aur QR code lagana hai, taaki customer scan karke check kar sake.
+Special inspection drive bhi chali. Reports ke mutabik, Lucknow mein kai hospital pharmacies ke licence suspend hue.
+Aur rule ho ya na ho, aaj customer pehle Google pe medical store near me hi search karta hai. Website nahi, to aap dikhte hi nahi.
+Medical store, clinic, ya koi bhi business? Website sirf teen din mein ready. Websites, automation, billing system, apps: hum bahut logon ki madad kar chuke hain.
+DM karo, ya comment karo PHARMACY. Aur kisi medical store wale dost ko bhejo.

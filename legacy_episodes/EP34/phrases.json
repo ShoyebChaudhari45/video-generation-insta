@@ -1,0 +1,109 @@
+{
+ "phrases": [
+  [
+   "Tumne abhi kisi reel pe comment kiya...",
+   "aur do second mein DM aa gaya.",
+   "Koi insaan nahi baitha tha."
+  ],
+  [
+   "Ye automation maine khud banaya hai,",
+   "aur mere account pe roz chalta hai."
+  ],
+  [
+   "Ab socho:",
+   "tumhari reel pe sau log comment karte hain,",
+   "\"price?\",",
+   "\"details?\"...",
+   "aur tum ghanton baad reply karte ho."
+  ],
+  [
+   "Tab tak customer kisi aur se khareed chuka hota hai."
+  ],
+  [
+   "Comment-to-DM automation mein:",
+   "jaise hi koi comment kare,",
+   "use turant DM:",
+   "price list,",
+   "PDF,",
+   "booking link."
+  ],
+  [
+   "Uska naam aur interest,",
+   "apne aap sheet mein save.",
+   "Har comment,",
+   "ek lead."
+  ],
+  [
+   "Aur ban ka darr?",
+   "Ye Meta ki official API pe chalta hai,",
+   "rules ke andar.",
+   "Koi jugaad wala tool nahi."
+  ],
+  [
+   "Coaches, shops, real estate, clinics, creators:",
+   "jinki reels pe comments aate hain,",
+   "unke liye ye seedha paisa hai."
+  ],
+  [
+   "Main tumhare account pe ye poora setup kar deta hoon:",
+   "keywords, messages, lead sheet, sab kuch."
+  ],
+  [
+   "Pehle free demo:",
+   "abhi isi reel pe comment karo AUTO...",
+   "aur khud dekho,",
+   "DM kaise aata hai."
+  ],
+  [
+   "Wahi system,",
+   "tumhare business ke liye.",
+   "Comment karo AUTO."
+  ]
+ ],
+ "keys": [
+  "comment",
+  "DM",
+  "second",
+  "insaan",
+  "automation",
+  "khud",
+  "roz",
+  "sau",
+  "price",
+  "details",
+  "ghanton",
+  "customer",
+  "khareed",
+  "turant",
+  "PDF",
+  "booking",
+  "link",
+  "sheet",
+  "lead",
+  "ban",
+  "darr",
+  "Meta",
+  "official",
+  "API",
+  "jugaad",
+  "Coaches",
+  "shops",
+  "real",
+  "estate",
+  "clinics",
+  "creators",
+  "paisa",
+  "setup",
+  "keywords",
+  "free",
+  "demo",
+  "AUTO",
+  "system",
+  "business"
+ ],
+ "gap_after_line": {
+  "0": 0.6,
+  "3": 0.45,
+  "8": 0.65
+ }
+}

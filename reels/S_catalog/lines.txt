@@ -1,0 +1,10 @@
+हर customer पूछ रहा है: भैया, price क्या है? Photo भेजो... और आप दिन भर एक ही photo भेज रहे हो। [pause 0.3]
+इस काम में रोज़ घंटों निकल जाते हैं। और रात को आए message का जवाब सुबह तक।
+Fix: WhatsApp Business पे catalog।
+हर product: photo, price और detail, एक जगह। Customer खुद देख ले।
+Link एक बार share करो: status पे, Instagram bio में, या Google profile पे।
+Customer cart बनाके order भेजता है। आपको सीधा list मिलती है, क्या चाहिए।
+साथ में quick replies: location, timing, payment के लिए एक tap।
+और ज़्यादा orders हैं? तो bot: order confirm, payment link और delivery update, सब automatic।
+कपड़े, मिठाई, electronics, bakery... हर दुकान के लिए काम करता है।
+अपनी दुकान का catalog set करवाना है? Comment करो CATALOG, या DM करो। और किसी दुकान वाले दोस्त को भेजो।

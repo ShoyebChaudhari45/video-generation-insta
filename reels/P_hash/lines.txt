@@ -1,0 +1,10 @@
+किसी भी अच्छी app का engineer भी तुम्हारा password नहीं देख सकता... अगर company सही काम कर रही है। यकीन नहीं होता ना?
+क्योंकि अच्छी websites तुम्हारा password save ही नहीं करतीं। वो save करती हैं उसका hash।
+Hash एक one-way machine है। Password अंदर डालो... बाहर निकलता है एक लंबा, random सा code।
+और ये machine उल्टी नहीं चलती। Code से password वापस निकालना, practically नामुमकिन।
+Magic देखो: password में सिर्फ़ एक letter बदलो... और पूरा code ही बदल जाता है।
+तो login कैसे होता है? तुम्हारे password का hash फिर से बनता है, और database वाले hash से match होता है। Match, तो अंदर।
+और एक twist: salt। हर user का अलग random टुकड़ा मिलाया जाता है, ताकि दो लोगों का same password हो, तब भी hash अलग बने।
+इसीलिए forgot password पे पुराना password नहीं मिलता, नया बनाना पड़ता है। क्योंकि पुराना किसी के पास है ही नहीं।
+और अगर कोई site तुम्हारा पुराना password email पे भेज दे? Red flag! मतलब वो password plain text में रख रही है। वहाँ password तुरंत बदलो।
+System design interview में ये सवाल पक्का आता है। Save करो, और उस दोस्त को भेजो, जो हर जगह एक ही password रखता है।

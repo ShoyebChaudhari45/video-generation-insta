@@ -1,0 +1,10 @@
+Phone ने तुम्हारी उंगली एक second से कम में पहचान ली... पर वो देखता क्या है? [pause 0.3]
+उंगली पे lines होती हैं: ridges, यानी उभार, और valleys, यानी गड्ढे। हर इंसान का pattern अलग।
+पुराने side या back sensors capacitive होते हैं: छोटे-छोटे cells, जो ridge और valley के charge का फ़र्क नापते हैं।
+Screen के अंदर वाले sensors: कुछ light से photo लेते हैं, कुछ ultrasonic आवाज़ से 3D map बनाते हैं।
+पर phone तुम्हारी उंगली की photo save नहीं करता।
+वो खास points निकालता है: जहाँ line खत्म होती है, जहाँ दो में बँट जाती है। इन्हें minutiae कहते हैं।
+इन points से एक mathematical template बनता है, और वो phone के secure chip में lock रहता है।
+अगली बार touch करो, नया template बनता है, और match होता है। Match, तो unlock।
+गीली या कटी हुई उंगली पे कभी-कभी fail होता है, क्योंकि pattern साफ़ नहीं मिलता।
+ऐसे ही tech secrets के लिए follow करो। और उस दोस्त को भेजो, जो हर बार try again देखता है।
